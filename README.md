@@ -12,7 +12,7 @@ The other rooms are static pages in the white/black "living archive" skin (`arch
 
 | Part | How it works |
 |---|---|
-| Cover | The name drawn as a building in section, inline SVG. Each letter is a symbol (`r-L`, `r-I`, ...) shared by a wide drawing and a stacked one for upright screens. I, A, G, U and the second N link to the five projects |
+| Cover | One word, Jung, in Inter Tight 600 converted to SVG outlines, so no extra font is loaded. A hairline ground, one scale figure and a soft haze in the project colours |
 | CV and index | The left side is sticky while the index scrolls past it and off the page, to show that the list goes on |
 | Colour | Each of the five selected projects owns one colour, set with `--glow` in `index.html` |
 | Stars | `***` released or complete, `**` beta, `*` in progress. Keep the counts in the CV tally in step with the index |

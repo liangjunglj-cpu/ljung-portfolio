@@ -3,7 +3,7 @@
 @import '@fontsource/roboto-mono/latin-400-italic.css';
 @import '@fontsource/roboto-mono/latin-700.css';
 
-:root{
+:root{--pump:1svh;--runway:1vw;
   --chiffon:#f7fafc;        /* page */
   --mascara:#0a1440;     /* ink */
   --velvet:#535d7c;      /* running text */
@@ -37,10 +37,10 @@ figure{min-width:0}
 .go:hover{text-decoration-thickness:3px}
 
 /* every sheet */
-.haus{position:relative;min-height:100svh;padding:var(--gutter)}
+.haus{position:relative;min-height:calc(100*var(--pump));padding:var(--gutter)}
 
 /* cover: a little shorter than the screen, so the next line shows */
-.debut{min-height:86svh;overflow:hidden}
+.debut{min-height:calc(86*var(--pump));overflow:hidden}
 .marquee{position:relative;z-index:2;flex-wrap:wrap}
 .marquee a{text-decoration:none;padding:6px 0;margin:-6px 0}
 .marquee a:hover{text-decoration:underline;text-underline-offset:5px}
@@ -55,11 +55,11 @@ figure{min-width:0}
   @keyframes sashay{from{transform:translateY(-6px)}to{transform:translateY(8px)}}
   @keyframes glow-up{from{opacity:.45}to{opacity:1}}
 }
-@media(max-aspect-ratio:1/1){.debut-name{inset:14% 0 5%}}
+@media screen and (max-aspect-ratio:1/1){.debut-name{inset:14% 0 5%}}
 
 /* CV and index */
 .cv{display:grid;grid-template-columns:minmax(0,65fr) minmax(0,35fr);padding:0}
-.cv-hold{position:sticky;top:0;height:100svh;padding:var(--gutter);display:grid;
+.cv-hold{position:sticky;top:0;height:calc(100*var(--pump));padding:var(--gutter);display:grid;
   grid-template-columns:1fr 1fr 1fr .98fr;column-gap:clamp(16px,1.7vw,30px);
   grid-template-rows:auto auto auto 1fr;
   grid-template-areas:"crown crown crown crown" "call call . ." ". who if work" "a b c tally"}
@@ -78,10 +78,10 @@ figure{min-width:0}
 .tally dd{letter-spacing:.3em}
 
 /* the index: longer than the screen on purpose, scrolls past the fixed left side */
-.cv-run{padding:var(--gutter) var(--gutter) 24svh clamp(8px,1vw,20px);scroll-margin-top:0}
+.cv-run{padding:var(--gutter) var(--gutter) calc(24*var(--pump)) clamp(8px,1vw,20px);scroll-margin-top:0}
 .crown-r{justify-content:flex-end}
 .runway{list-style:none;padding:0;margin-top:clamp(18px,3.4vh,34px)}
-.runway li{display:grid;grid-template-columns:4.6em minmax(0,1fr) auto;align-items:start;min-height:max(60px,7.6svh);padding-bottom:.9em;color:var(--closet)}
+.runway li{display:grid;grid-template-columns:4.6em minmax(0,1fr) auto;align-items:start;min-height:max(60px,7.6*var(--pump));padding-bottom:.9em;color:var(--closet)}
 .runway time,.stars{letter-spacing:.3em;font-size:clamp(13px,1vw,17px);line-height:1.6}
 .runway a{text-decoration:none;justify-self:start}
 .runway b,.runway i{display:block}
@@ -108,7 +108,7 @@ article{scroll-margin-top:0}
 .facts dd{color:var(--mascara)}
 .lead .go{color:var(--mascara)}
 .lead-pic{grid-area:pic;align-self:center;position:relative}
-.lead-pic img,.lead-pic video{width:100%;max-height:calc(100svh - 190px);object-fit:cover}
+.lead-pic img,.lead-pic video{width:100%;max-height:calc(100*var(--pump) - 190px);object-fit:cover}
 .lead-pic img[src*="ue_city"]{aspect-ratio:1920/1030}  /* trims the black bars in the render */
 .lead-pic.draw img,.lead-pic.tall video{width:auto;max-width:100%;object-fit:contain;margin-inline:auto}
 .lead-pic.tall,.lead-pic.draw{width:fit-content;justify-self:center}
@@ -130,21 +130,47 @@ figcaption{margin-top:10px;font-size:11.5px;font-style:italic;color:var(--velvet
 /* drawings are shown whole */
 .plates-cs1{grid-template-rows:auto 1fr;grid-template-columns:repeat(3,minmax(0,1fr));grid-template-areas:"crown crown crown" "one two three";align-items:center}
 .plates-cs1 img{height:auto;flex:none}
-.plates-mom img{object-fit:contain;background:#060a13}
-.plates-vogue{grid-template-rows:auto 1fr;grid-template-columns:repeat(3,minmax(0,1fr));grid-template-areas:"crown crown crown" "one two three";align-items:center}
-.plates-vogue img{height:auto;flex:none;aspect-ratio:1}
+/* Museum of Memories: drawings cut free of their backdrop, sitting straight on the page */
+#museum img[src*="bare_"]{mix-blend-mode:normal}
+.plates-drift img{object-fit:contain}
+.ballroom{grid-column:1/-1;grid-row:2/-1;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;align-items:center}
+.ballroom img{height:auto;flex:none;min-height:0}
+@media screen and (min-width:821px),print{
+  .lead-strut{overflow:hidden}
+  .lead-strut .lead-text{z-index:1}
+  .lead-strut .lead-pic{align-self:end;justify-self:end;width:min(106% + var(--gutter),(100*var(--pump) - 62px)*1.489);margin:0 calc(-1*var(--gutter)) -92px 0}
+  .lead-strut .lead-pic img{max-height:none}
+  .lead-strut figcaption{position:absolute;left:10%;top:11%;max-width:36%;margin:0}
+  .plates-drift{display:block;overflow:hidden}
+  .plates-drift .crown{position:relative;z-index:2}
+  .plates-drift figure{position:absolute;display:block}
+  .plates-drift img{height:auto;min-height:0;width:100%}
+  .plates-drift figure:nth-of-type(1){left:calc(var(--gutter)*-1);bottom:calc(-3*var(--pump));width:min(64*var(--runway),104*var(--pump))}
+  .plates-drift figure:nth-of-type(1) figcaption{position:absolute;left:calc(var(--gutter)*2);bottom:calc(7*var(--pump))}
+  .plates-drift figure:nth-of-type(2){right:calc(19*var(--runway));top:calc(9*var(--pump));width:min(20*var(--runway),38*var(--pump))}
+  .plates-drift figure:nth-of-type(3){right:var(--gutter);top:calc(40*var(--pump));width:min(18*var(--runway),34*var(--pump))}
+  .plates-vogue{grid-template-rows:auto 1fr;grid-template-columns:minmax(0,1fr);grid-template-areas:"crown" "stage"}
+  .ballroom{grid-area:stage;display:block;place-self:center;position:relative;width:min(100%,(100*var(--pump) - 190px)*1.86);aspect-ratio:1.86}
+  .ballroom figure{position:absolute;display:block}
+  .ballroom figure:nth-of-type(1){left:0;bottom:0;width:22.4%}
+  .ballroom figure:nth-of-type(2){left:12.7%;bottom:0;width:46.5%}
+  .ballroom figure:nth-of-type(3){left:50.4%;top:0;width:49.6%}
+  .ballroom figcaption{white-space:nowrap}
+  .ballroom figure:nth-of-type(2) figcaption{margin-left:52%}
+  .ballroom figure:nth-of-type(3) figcaption{margin-left:45%}
+}
 .plates-kiki .frame img{transform:scale(1.09)}
 .plates-alm{grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);grid-template-areas:"crown crown" "one two" "three two"}
 .plates-alm img{object-fit:contain;object-position:0 0}
 /* a pair of drawings standing on the same line */
 .plates-duet{grid-template-rows:auto 1fr auto 1fr;grid-template-columns:minmax(0,1.69fr) minmax(0,1fr);grid-template-areas:"crown crown" ". ." "one two" ". .";align-items:end}
 .plates-hush{grid-template-columns:minmax(0,1.14fr) minmax(0,1fr)}
-.plates-duet img{height:auto;flex:none;min-height:0;max-height:calc(100svh - 220px);object-fit:contain}
+.plates-duet img{height:auto;flex:none;min-height:0;max-height:calc(100*var(--pump) - 220px);object-fit:contain}
 
 /* contact */
 .finale{display:grid;grid-template-columns:minmax(0,3.2fr) minmax(0,4fr) minmax(0,4.8fr);grid-template-rows:auto 1fr;grid-template-areas:"crown crown crown" "pic text portal";gap:clamp(24px,3.4vw,64px);align-items:center;padding-bottom:92px}
 .finale-pic{grid-area:pic}
-.finale-pic img{width:100%;max-height:74svh;object-fit:cover;object-position:50% 90%;filter:grayscale(1) contrast(1.12)}
+.finale-pic img{width:100%;max-height:calc(74*var(--pump));object-fit:cover;object-position:50% 90%;filter:grayscale(1) contrast(1.12)}
 .finale-text{grid-area:text}
 .finale-mail{display:inline-block;margin-top:1.6em;font-size:clamp(15px,1.35vw,23px);background:var(--marigold);text-decoration:none;padding:.15em .4em;overflow-wrap:anywhere}
 .finale-mail:hover{background:var(--mascara);color:#fff}
@@ -156,7 +182,7 @@ figcaption{margin-top:10px;font-size:11.5px;font-style:italic;color:var(--velvet
 .portal:hover .go{text-decoration-thickness:3px}
 
 /* colour tabs on the page edge */
-.hanky{position:fixed;right:0;bottom:0;z-index:20;background:var(--chiffon);padding:10px var(--gutter) 0 14px}
+.hanky{position:fixed;right:0;bottom:0;z-index:20;background:var(--chiffon);box-shadow:0 0 26px 22px var(--chiffon);padding:10px var(--gutter) 0 14px}
 .hanky-tea{text-align:right;font-size:14px;letter-spacing:.08em;margin-bottom:4px}
 .hanky-tea span{font-weight:400}
 .hanky-row{display:flex;gap:9px}
@@ -166,7 +192,7 @@ figcaption{margin-top:10px;font-size:11.5px;font-style:italic;color:var(--velvet
 .hanky a:hover,.hanky a:focus-visible{opacity:1;height:36px;margin-top:-8px}
 
 /* tablets and small laptops */
-@media(max-width:1180px){
+@media screen and (max-width:1180px){
   .cv{display:block;padding:var(--gutter)}
   .cv-hold{position:static;height:auto;padding:0;grid-template-columns:1fr 1fr;grid-template-rows:none;
     grid-template-areas:"crown crown" "call call" "who who" "a b" "c b" "if if" "work work" "tally tally"}
@@ -177,9 +203,9 @@ figcaption{margin-top:10px;font-size:11.5px;font-style:italic;color:var(--velvet
   .cv-run{padding:34px 0 80px;scroll-margin-top:0}
   .crown-r{display:none}
 }
-@media(max-width:820px){
+@media screen and (max-width:820px){
   body{font-size:14px}
-  .debut{min-height:84svh}
+  .debut{min-height:calc(84*var(--pump))}
   .marquee-links{order:3;width:100%;gap:1.8em}
   .crown span:last-child:not(.crown-mid){display:none}
   .cv-hold{grid-template-columns:1fr;grid-template-areas:"crown" "call" "who" "a" "b" "c" "if" "work" "tally"}
@@ -190,15 +216,16 @@ figcaption{margin-top:10px;font-size:11.5px;font-style:italic;color:var(--velvet
   .runway time{letter-spacing:.14em}.stars{letter-spacing:.1em}
   .haus:not(.debut){min-height:0}
   .lead,.lead.flip{grid-template-columns:minmax(0,1fr);grid-template-rows:auto;grid-template-areas:"crown" "pic" "text";padding-bottom:40px;padding-top:44px}
-  .lead-pic img,.lead-pic video{max-height:70svh}
+  .lead-pic img,.lead-pic video{max-height:calc(70*var(--pump))}
   .sash{letter-spacing:.18em}
   .plates{display:flex;flex-direction:column;padding-bottom:56px}
   .plates .crown{display:none}
+  .ballroom{display:flex;flex-direction:column;align-items:stretch;gap:26px}
   .plates img,.plates .frame img{height:auto;flex:none;min-height:0}
   .frame{flex:none;min-height:0}
   .finale{grid-template-columns:minmax(0,1fr);grid-template-rows:auto;grid-template-areas:"crown" "text" "portal" "pic";padding-bottom:110px}
   /* tabs become one slim bar along the bottom */
-  .hanky{left:0;display:flex;align-items:center;justify-content:space-between;padding:0 var(--gutter) env(safe-area-inset-bottom);border-top:1px solid #dbe4ec}
+  .hanky{box-shadow:none;left:0;display:flex;align-items:center;justify-content:space-between;padding:0 var(--gutter) env(safe-area-inset-bottom);border-top:1px solid #dbe4ec}
   .hanky-tea{margin:0;font-size:12px}
   .hanky-row{gap:6px}
   .hanky a{width:30px;height:30px}
@@ -210,10 +237,13 @@ figcaption{margin-top:10px;font-size:11.5px;font-style:italic;color:var(--velvet
 /* prints as a landscape PDF, one sheet per page */
 @media print{
   @page{size:A3 landscape;margin:0}
+  :root{--pump:2.97mm;--runway:4.2mm;--gutter:9mm}
   .hanky,.skip,.hush,.marquee-links{display:none!important}
   *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
   .haus{min-height:0;height:297mm;break-after:page;overflow:hidden}
   .cv-hold{position:static;height:297mm}
   .cv-run{padding-bottom:0}
+  .runway li{min-height:15mm}
+  .plates-drift figure:nth-of-type(1){bottom:0;width:290mm} /* an image taller than the paper gets dropped */
   .finale{break-after:auto}
 }

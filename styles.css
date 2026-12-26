@@ -309,6 +309,8 @@ body.is-hovering .cursor-ring{width:56px;height:56px;opacity:.9}
 .hscroll-track{display:flex;gap:26px;align-items:center;will-change:transform;width:max-content}
 .hs-panel{flex:0 0 auto;margin:0}
 .hs-panel img{height:52svh;width:auto;max-width:none}
+.hs-panel.poly-frame:has(img[src*="bare_"]){background:none;border-color:transparent;box-shadow:none}
+.hs-panel.poly-frame img[src*="bare_"]{background:none}
 .hs-panel.tall img{height:66svh}
 .hs-panel figcaption{font-size:.62rem;letter-spacing:.16em;color:var(--ink-soft);padding:9px 4px 2px}
 @media(max-width:920px){

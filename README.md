@@ -12,7 +12,7 @@ The other rooms are static pages in the white/black "living archive" skin (`arch
 
 | Part | How it works |
 |---|---|
-| Cover | A soft, out of focus J in the project colours with the name set small inside it. Inline SVG; the name is Inter Tight 600 converted to outlines, so no extra font is loaded |
+| Cover | The Museum of Memories cube as a soft blue square, mostly below a waterline, with one lit room and the name small inside. Inline SVG; the name is Inter Tight 600 converted to outlines, so no extra font is loaded |
 | CV and index | The left side is sticky while the index scrolls past it and off the page, to show that the list goes on |
 | Colour | Each of the five selected projects owns one colour, set with `--glow` in `index.html` |
 | Stars | `***` released or complete, `**` beta, `*` in progress. Keep the counts in the CV tally in step with the index |

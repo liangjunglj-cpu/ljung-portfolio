@@ -6,7 +6,7 @@
 <title>Liang Jung | Portfolio 2026</title>
 <meta name="description" content="Selected work by Chen Liang Jung, architecture student at SUTD: buildings, and the software that checks them.">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
-<meta name="theme-color" content="#ffffff">
+<meta name="theme-color" content="#f7fafc">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Liang Jung | Portfolio 2026">
 <meta property="og:description" content="Selected work by Chen Liang Jung, architecture student at SUTD: buildings, and the software that checks them.">
@@ -29,22 +29,24 @@
     <span class="marquee-links"><a href="#cv">CV</a><a href="#work">Index</a><a href="#contact">Contact</a></span>
     <a class="marquee-out" href="world.html">Walk the 3D world →</a>
   </nav>
-  <!-- a J, out of focus: the initial as one soft sweep, with the name set small inside it (Inter Tight, outlined) -->
+  <!-- the Museum of Memories cube, out of focus and mostly under water, one room lit; the name is Inter Tight, outlined -->
   <h1 class="debut-name"><svg viewBox="400 0 860 900" role="img" aria-label="Jung">
     <defs>
-      <filter id="haze" filterUnits="userSpaceOnUse" x="0" y="-400" width="1800" height="1700"><feGaussianBlur stdDeviation="44"/></filter>
-      <filter id="haze-near" filterUnits="userSpaceOnUse" x="0" y="-400" width="1800" height="1700"><feGaussianBlur stdDeviation="25"/></filter>
-      <linearGradient id="fade" gradientUnits="userSpaceOnUse" x1="1165" y1="60" x2="1055" y2="440"><stop stop-color="#17181a" stop-opacity="0"/><stop offset="1" stop-color="#17181a"/></linearGradient>
-      <linearGradient id="fade-leaf" gradientUnits="userSpaceOnUse" x1="1175" y1="20" x2="1065" y2="400"><stop stop-color="#b0d295" stop-opacity=".15"/><stop offset="1" stop-color="#a3cb84"/></linearGradient>
+      <filter id="haze" filterUnits="userSpaceOnUse" x="300" y="0" width="1060" height="1000"><feGaussianBlur stdDeviation="60"/></filter>
+      <filter id="haze-near" filterUnits="userSpaceOnUse" x="300" y="0" width="1060" height="1000"><feGaussianBlur stdDeviation="22"/></filter>
+      <filter id="haze-lamp" filterUnits="userSpaceOnUse" x="300" y="0" width="1060" height="1000"><feGaussianBlur stdDeviation="12"/></filter>
+      <linearGradient id="water" gradientUnits="userSpaceOnUse" x1="0" y1="300" x2="0" y2="980"><stop stop-color="var(--bath)"/><stop offset="1" stop-color="var(--chiffon)"/></linearGradient>
+      <linearGradient id="deep" gradientUnits="userSpaceOnUse" x1="0" y1="250" x2="0" y2="740"><stop stop-color="#bfe6ff"/><stop offset=".16" stop-color="#6db8ff"/><stop offset=".5" stop-color="var(--castro)"/><stop offset="1" stop-color="var(--mascara)"/></linearGradient>
     </defs>
+    <rect fill="url(#water)" x="-3000" y="303" width="7600" height="900"/>
     <g class="aura">
-      <path filter="url(#haze)" fill="url(#fade-leaf)" d="M1101 27L1089 58L1076 89L1063 118L1049 147L1035 176L1021 205L1007 233L993 262L979 290L965 319L951 348L937 378L924 408L912 435L896 465L881 490L866 510L852 527L838 542L825 553L813 561L802 568L792 571L783 574L776 575L768 576L759 576L746 573L741 572L733 569L726 567L719 564L713 561L708 557L702 554L697 550L692 546L688 541L683 535L679 529L674 522L670 512L656 482L634 457L606 440L573 433L540 436L510 450L485 472L468 500L461 533L464 566L467 583L471 603L477 624L485 644L494 664L504 684L517 703L530 722L546 740L563 757L581 773L601 787L622 801L648 815L689 832L735 843L783 846L830 842L875 830L919 813L960 790L998 763L1032 730L1063 693L1089 652L1112 608L1130 561L1142 513L1149 476L1155 444L1159 411L1164 380L1169 348L1173 316L1177 285L1181 253L1186 222L1190 190L1195 158L1200 126L1206 93L1213 61Z"/>
-      <ellipse filter="url(#haze)" fill="var(--castro)" cx="930" cy="765" rx="180" ry="50" transform="rotate(-38 930 765)"/>
-      <ellipse filter="url(#haze)" fill="var(--marigold)" cx="530" cy="545" rx="98" ry="118"/>
-      <path filter="url(#haze-near)" fill="url(#fade)" d="M1142 43L1130 74L1117 104L1103 134L1089 163L1075 192L1061 221L1047 249L1033 278L1019 306L1006 335L992 364L978 394L964 424L952 452L936 484L919 511L903 534L886 554L870 571L854 585L839 596L825 604L811 610L797 613L784 615L772 615L758 615L741 610L733 608L723 604L714 600L706 596L698 592L691 587L684 581L677 575L671 569L665 562L660 555L655 547L650 538L645 527L636 506L621 489L601 478L579 473L557 475L536 484L519 499L508 519L503 541L505 563L508 580L511 598L517 616L523 635L531 653L540 670L551 688L563 705L577 721L592 736L609 751L627 764L646 777L669 790L706 805L747 815L790 818L832 814L873 804L912 788L950 768L984 742L1016 712L1044 678L1069 640L1089 599L1106 554L1118 508L1125 472L1130 440L1135 408L1140 376L1144 344L1148 312L1153 281L1157 249L1161 218L1166 186L1170 154L1175 122L1181 90L1188 57Z"/>
+      <rect filter="url(#haze)" fill="var(--carnation)" x="590" y="250" width="480" height="490"/>
+      <rect filter="url(#haze-near)" fill="url(#deep)" x="600" y="256" width="460" height="460"/>
+      <rect class="lamp" filter="url(#haze-near)" fill="#ff7a2e" x="930" y="560" width="62" height="62"/><rect filter="url(#haze-lamp)" fill="var(--marigold)" x="938" y="568" width="46" height="46"/>
+      <g class="lipstick" transform="translate(660 650) scale(.027)"><path d="M240.7 9.8Q177.2 9.8 124.8 -12.9Q72.3 -35.6 41.5 -81.1Q10.7 -126.5 10.7 -193.4V-204.6H141.6V-193.4Q141.6 -164.1 154.1 -142.6Q166.5 -121.1 189 -109.9Q211.4 -98.6 240.7 -98.6Q272.5 -98.6 294.7 -111.8Q316.9 -125 328.4 -151.4Q339.8 -177.7 339.8 -215.8V-727.5H470.2V-215.8Q470.2 -145.5 442.1 -95Q414.1 -44.4 362.5 -17.3Q311 9.8 240.7 9.8Z"/><path d="M898 -229V-545.9H1026.4V0H901.9V-97.2H896Q877.5 -51.3 835.5 -22Q793.5 7.3 732 6.8Q678.2 6.8 637.5 -16.8Q596.7 -40.5 573.5 -86.7Q550.3 -132.8 550.3 -198.2V-545.9H678.7V-217.8Q678.7 -166.5 707.3 -135.7Q735.9 -105 782.2 -105.5Q810.6 -105.5 837.2 -119.1Q863.8 -132.8 880.9 -160.2Q898 -187.5 898 -229Z"/><path d="M1229.5 -319.3V0H1101.1V-545.9H1227.1V-452.6H1233.4Q1252 -498.5 1291.8 -525.6Q1331.6 -552.7 1393.1 -552.7Q1449.7 -552.7 1491.7 -528.8Q1533.7 -504.9 1556.9 -458.7Q1580.1 -412.6 1580.1 -347.2V0H1451.7V-327.1Q1451.7 -381.8 1423.4 -412.8Q1395.1 -443.8 1345.3 -443.8Q1311.6 -443.8 1285.4 -429.2Q1259.3 -414.6 1244.4 -387Q1229.5 -359.4 1229.5 -319.3Z"/><path d="M1891.2 215.8Q1787.2 215.8 1727.6 175.5Q1668 135.3 1650.9 78.1L1766.2 49.8Q1774 65.9 1789.1 81.8Q1804.3 97.7 1829.6 108.2Q1855 118.7 1893.6 118.7Q1948.3 118.7 1984.2 92Q2020.1 65.4 2020.1 5.4V-97.7H2012.8Q2003.5 -78.1 1984.4 -57.4Q1965.4 -36.6 1934.4 -22.2Q1903.4 -7.8 1856 -7.8Q1793.5 -7.8 1742.5 -37.6Q1691.5 -67.4 1661.4 -126.5Q1631.4 -185.5 1631.4 -274.4Q1631.4 -364.3 1661.4 -426.3Q1691.5 -488.3 1742.7 -520.5Q1794 -552.7 1857 -552.7Q1904.8 -552.7 1936.1 -536.6Q1967.3 -520.5 1985.9 -497.8Q2004.5 -475.1 2014.7 -455.6H2021.5V-545.9H2147V8.8Q2147 78.6 2113.8 124.5Q2080.6 170.4 2022.8 193.1Q1964.9 215.8 1891.2 215.8ZM1892.1 -108.9Q1953.7 -108.9 1987.1 -153.1Q2020.6 -197.3 2020.6 -275.4Q2020.6 -327.1 2005.9 -365.7Q1991.3 -404.3 1962.5 -425.8Q1933.7 -447.3 1892.1 -447.3Q1849.2 -447.3 1820.4 -424.8Q1791.6 -402.3 1777.2 -363.5Q1762.8 -324.7 1762.8 -275.4Q1762.8 -225.6 1777.4 -188Q1792.1 -150.4 1821.1 -129.6Q1850.2 -108.9 1892.1 -108.9Z"/></g>
     </g>
-    <g class="lipstick"><g transform="scale(.026)"><path d="M240.7 9.8Q177.2 9.8 124.8 -12.9Q72.3 -35.6 41.5 -81.1Q10.7 -126.5 10.7 -193.4V-204.6H141.6V-193.4Q141.6 -164.1 154.1 -142.6Q166.5 -121.1 189 -109.9Q211.4 -98.6 240.7 -98.6Q272.5 -98.6 294.7 -111.8Q316.9 -125 328.4 -151.4Q339.8 -177.7 339.8 -215.8V-727.5H470.2V-215.8Q470.2 -145.5 442.1 -95Q414.1 -44.4 362.5 -17.3Q311 9.8 240.7 9.8Z"/><path d="M898 -229V-545.9H1026.4V0H901.9V-97.2H896Q877.5 -51.3 835.5 -22Q793.5 7.3 732 6.8Q678.2 6.8 637.5 -16.8Q596.7 -40.5 573.5 -86.7Q550.3 -132.8 550.3 -198.2V-545.9H678.7V-217.8Q678.7 -166.5 707.3 -135.7Q735.9 -105 782.2 -105.5Q810.6 -105.5 837.2 -119.1Q863.8 -132.8 880.9 -160.2Q898 -187.5 898 -229Z"/><path d="M1229.5 -319.3V0H1101.1V-545.9H1227.1V-452.6H1233.4Q1252 -498.5 1291.8 -525.6Q1331.6 -552.7 1393.1 -552.7Q1449.7 -552.7 1491.7 -528.8Q1533.7 -504.9 1556.9 -458.7Q1580.1 -412.6 1580.1 -347.2V0H1451.7V-327.1Q1451.7 -381.8 1423.4 -412.8Q1395.1 -443.8 1345.3 -443.8Q1311.6 -443.8 1285.4 -429.2Q1259.3 -414.6 1244.4 -387Q1229.5 -359.4 1229.5 -319.3Z"/><path d="M1891.2 215.8Q1787.2 215.8 1727.6 175.5Q1668 135.3 1650.9 78.1L1766.2 49.8Q1774 65.9 1789.1 81.8Q1804.3 97.7 1829.6 108.2Q1855 118.7 1893.6 118.7Q1948.3 118.7 1984.2 92Q2020.1 65.4 2020.1 5.4V-97.7H2012.8Q2003.5 -78.1 1984.4 -57.4Q1965.4 -36.6 1934.4 -22.2Q1903.4 -7.8 1856 -7.8Q1793.5 -7.8 1742.5 -37.6Q1691.5 -67.4 1661.4 -126.5Q1631.4 -185.5 1631.4 -274.4Q1631.4 -364.3 1661.4 -426.3Q1691.5 -488.3 1742.7 -520.5Q1794 -552.7 1857 -552.7Q1904.8 -552.7 1936.1 -536.6Q1967.3 -520.5 1985.9 -497.8Q2004.5 -475.1 2014.7 -455.6H2021.5V-545.9H2147V8.8Q2147 78.6 2113.8 124.5Q2080.6 170.4 2022.8 193.1Q1964.9 215.8 1891.2 215.8ZM1892.1 -108.9Q1953.7 -108.9 1987.1 -153.1Q2020.6 -197.3 2020.6 -275.4Q2020.6 -327.1 2005.9 -365.7Q1991.3 -404.3 1962.5 -425.8Q1933.7 -447.3 1892.1 -447.3Q1849.2 -447.3 1820.4 -424.8Q1791.6 -402.3 1777.2 -363.5Q1762.8 -324.7 1762.8 -275.4Q1762.8 -225.6 1777.4 -188Q1792.1 -150.4 1821.1 -129.6Q1850.2 -108.9 1892.1 -108.9Z"/></g></g>
-    <g fill="var(--ruby)"><g transform="translate(790 455)"><circle cy="-27" r="3.6"/><path d="M-4-22h8l2 12-3 1 1 21h-3L0-6l-2 18h-3l1-21-3-1Z"/></g><g transform="translate(1215 560)"><circle cy="-27" r="3.6"/><path d="M-4-22h8l2 12-3 1 1 21h-3L0-6l-2 18h-3l1-21-3-1Z"/></g><g transform="translate(640 868)"><circle cy="-27" r="3.6"/><path d="M-4-22h8l2 12-3 1 1 21h-3L0-6l-2 18h-3l1-21-3-1Z"/></g></g>
+    <path class="tide" d="M-3000 303H4600"/>
+    <g fill="var(--ruby)"><g transform="translate(500 291)"><circle cy="-27" r="3.6"/><path d="M-4-22h8l2 12-3 1 1 21h-3L0-6l-2 18h-3l1-21-3-1Z"/></g><g transform="translate(1180 291)"><circle cy="-27" r="3.6"/><path d="M-4-22h8l2 12-3 1 1 21h-3L0-6l-2 18h-3l1-21-3-1Z"/></g></g>
   </svg></h1>
 </header>
 
@@ -86,15 +88,15 @@
     <div class="crown crown-r"><span>Liangjung /2026</span></div>
     <ol class="runway">
       <li><time>2026</time><a href="tools.html#p-kern"><b>Kern</b><i>Desktop modeller for solids and NURBS</i></a><span class="stars" aria-label="In beta">**</span></li>
-      <li class="slay" style="--glow:var(--castro)"><time>2026</time><a href="#museum"><b>Museum of Memories</b><i>Core Studio 02, an archive in the Bering Strait</i></a><span class="stars" aria-label="Complete">***</span></li>
+      <li class="slay lip" style="--glow:var(--castro)"><time>2026</time><a href="#museum"><b>Museum of Memories</b><i>Core Studio 02, an archive in the Bering Strait</i></a><span class="stars" aria-label="Complete">***</span></li>
       <li><time>2025</time><a href="tools.html#p-wasp"><b>wasp-mcp</b><i>Text prompt to Grasshopper canvas</i></a><span class="stars" aria-label="Released">***</span></li>
       <li class="slay" style="--glow:var(--carnation)"><time>2026</time><a href="#almond"><b>Almond</b><i>Structural solver and model library for Rhino</i></a><span class="stars" aria-label="Released">***</span></li>
       <li><time>2026</time><a href="tools.html#p-chestnut"><b>Chestnut</b><i>Generated worlds for VR, undergraduate research</i></a><span class="stars" aria-label="In progress">*</span></li>
-      <li class="slay lip" style="--glow:var(--ruby)"><time>2025</time><a href="#studio"><b>Core Studio 01</b><i>Four exercises, ending at MoMA Singapore</i></a><span class="stars" aria-label="Complete">***</span></li>
+      <li class="slay" style="--glow:var(--ruby)"><time>2025</time><a href="#studio"><b>Core Studio 01</b><i>Four exercises, ending at MoMA Singapore</i></a><span class="stars" aria-label="Complete">***</span></li>
       <li><time>2025</time><a href="tools.html#p-betelnut"><b>Betelnut</b><i>Map first planning tool for architects</i></a><span class="stars" aria-label="In beta">**</span></li>
       <li class="slay" style="--glow:var(--marigold)"><time>2026</time><a href="#ginkgo"><b>Ginkgo</b><i>A compiler that builds worlds from intent</i></a><span class="stars" aria-label="In progress">*</span></li>
       <li><time>2025</time><a href="archive.html#practice"><b>Building 0</b><i>Interior working space, SUTD</i></a><span class="stars" aria-label="In progress">*</span></li>
-      <li class="slay" style="--glow:var(--leather)"><time>2026</time><a href="#y2k"><b>Project Y2K</b><i>Action RPG in Unreal Engine 5.8</i></a><span class="stars" aria-label="In progress">*</span></li>
+      <li class="slay lip" style="--glow:var(--leather)"><time>2026</time><a href="#y2k"><b>Project Y2K</b><i>Action RPG in Unreal Engine 5.8</i></a><span class="stars" aria-label="In progress">*</span></li>
       <li><time>2025</time><a href="studio1.html#p-ex2"><b>Yara Minga</b><i>Reef architecture carved from seabed limestone</i></a><span class="stars" aria-label="Complete">***</span></li>
       <li><time>2026</time><a href="dream-engine.html"><b>The Dream Engine</b><i>Essay on AI, taste and risk</i></a><span class="stars" aria-label="Complete">***</span></li>
       <li><time>2024</time><a href="archive.html#practice"><b>Urban heat</b><i>Research, LKY Centre for Innovative Cities</i></a><span class="stars" aria-label="In progress">*</span></li>
@@ -107,7 +109,7 @@
 </section>
 
 <!-- 1 MUSEUM OF MEMORIES -->
-<article id="museum" style="--glow:var(--castro)" aria-labelledby="h-museum">
+<article id="museum" class="lip" style="--glow:var(--castro)" aria-labelledby="h-museum">
   <section class="haus lead" data-tea="MOM ***" data-look="01/02" data-tab="museum">
     <div class="crown"><span>Architecture</span><span class="crown-mid">Core Studio 02</span><span>Liangjung /2026</span></div>
     <div class="lead-text">
@@ -151,7 +153,7 @@
 </article>
 
 <!-- 3 CORE STUDIO 01 -->
-<article id="studio" class="lip" style="--glow:var(--ruby)" aria-labelledby="h-studio">
+<article id="studio" style="--glow:var(--ruby)" aria-labelledby="h-studio">
   <section class="haus lead" data-tea="CS1 ***" data-look="01/02" data-tab="studio">
     <div class="crown"><span>Architecture</span><span class="crown-mid">SUTD 20.101</span><span>Liangjung /2026</span></div>
     <div class="lead-text">
@@ -195,7 +197,7 @@
 </article>
 
 <!-- 5 PROJECT Y2K -->
-<article id="y2k" style="--glow:var(--leather)" aria-labelledby="h-y2k">
+<article id="y2k" class="lip" style="--glow:var(--leather)" aria-labelledby="h-y2k">
   <section class="haus lead" data-tea="Y2K *" data-look="01/02" data-tab="y2k">
     <div class="crown"><span>Game</span><span class="crown-mid">World building</span><span>Liangjung /2026</span></div>
     <div class="lead-text">
@@ -216,7 +218,7 @@
 </article>
 
 <!-- CONTACT -->
-<section class="haus finale" id="contact" data-tea="LJ" data-look="/2026" aria-labelledby="h-contact">
+<section class="haus finale" id="contact" data-tea="JUNG" data-look="/2026" aria-labelledby="h-contact">
   <div class="crown"><span>Portfolio</span><span class="crown-mid">Contact</span><span>Liangjung /2026</span></div>
   <figure class="finale-pic"><img vite-ignore src="assets/photo/campus.jpg" width="960" height="1280" loading="lazy" alt="Liang Jung standing between the terraces of the SUTD campus"></figure>
   <div class="finale-text">

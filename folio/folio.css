@@ -4,15 +4,16 @@
 @import '@fontsource/roboto-mono/latin-700.css';
 
 :root{
-  --chiffon:#fff;        /* page */
-  --mascara:#17181a;     /* ink */
-  --velvet:#696a6e;      /* running text */
-  --closet:#949599;      /* index entries that are not selected */
-  --castro:#62c9c6;      /* Museum of Memories */
-  --carnation:#b0d295;   /* Almond */
-  --ruby:#d4213d;        /* Core Studio 01 */
-  --marigold:#fbd045;    /* Ginkgo */
-  --leather:#a9a9ad;     /* Project Y2K */
+  --chiffon:#f7fafc;        /* page */
+  --mascara:#0a1440;     /* ink */
+  --velvet:#535d7c;      /* running text */
+  --closet:#69728f;      /* index entries that are not selected */
+  --castro:#1b3bff;      /* Museum of Memories */
+  --carnation:#8fd3ff;   /* Almond */
+  --ruby:#ff5a1f;        /* Core Studio 01 */
+  --marigold:#ffc35c;    /* Ginkgo */
+  --leather:#0a1440;     /* Project Y2K */
+  --bath:#cfe9f8;       /* water on the cover */
   --gutter:clamp(18px,2.2vw,36px);
   --strut:.3em;          /* letter spacing of the capital lines */
 }
@@ -46,12 +47,15 @@ figure{min-width:0}
 .marquee-links{display:flex;gap:2.4em}
 .debut-name{position:absolute;inset:4% 0 5%;margin:0;pointer-events:none}
 .debut-name svg{display:block;width:100%;height:100%;overflow:visible}
-.lipstick{fill:#fff;transform:translate(938px,632px)}
+.lipstick{fill:#fff}
+.tide{fill:none;stroke:var(--mascara);stroke-width:1;vector-effect:non-scaling-stroke}
 @media(prefers-reduced-motion:no-preference){
-  .aura{animation:sashay 14s ease-in-out infinite alternate}
-  @keyframes sashay{from{transform:translate(-8px,5px)}to{transform:translate(12px,-7px)}}
+  .aura{animation:sashay 9s ease-in-out infinite alternate}
+  .lamp{animation:glow-up 7s ease-in-out infinite alternate}
+  @keyframes sashay{from{transform:translateY(-6px)}to{transform:translateY(8px)}}
+  @keyframes glow-up{from{opacity:.45}to{opacity:1}}
 }
-@media(max-aspect-ratio:1/1){.debut-name{inset:14% 0 5%}.lipstick{transform:translate(932px,633px) scale(1.15)}}
+@media(max-aspect-ratio:1/1){.debut-name{inset:14% 0 5%}}
 
 /* CV and index */
 .cv{display:grid;grid-template-columns:minmax(0,65fr) minmax(0,35fr);padding:0}
@@ -88,7 +92,7 @@ figure{min-width:0}
 .runway .slay time{color:var(--closet)}
 .slay b{background:var(--glow)}
 .slay.lip b{color:#fff}
-.slay a:hover b{background:var(--mascara);color:#fff}
+.slay a:hover b{background:var(--mascara);color:#fff;text-decoration:underline;text-underline-offset:4px}
 
 /* project opener */
 .lead{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);grid-template-rows:auto 1fr;grid-template-areas:"crown crown" "text pic";column-gap:clamp(28px,4.4vw,84px);row-gap:clamp(20px,4vh,44px);padding-bottom:92px}
@@ -108,6 +112,7 @@ article{scroll-margin-top:0}
 .lead-pic img[src*="ue_city"]{aspect-ratio:1920/1030}  /* trims the black bars in the render */
 .lead-pic.draw img,.lead-pic.tall video{width:auto;max-width:100%;object-fit:contain;margin-inline:auto}
 .lead-pic.tall,.lead-pic.draw{width:fit-content;justify-self:center}
+figure img{mix-blend-mode:multiply} /* white drawing sheets take the page colour */
 figcaption{margin-top:10px;font-size:11.5px;font-style:italic;color:var(--velvet)}
 .hush{position:absolute;right:0;bottom:-4px;font:700 10px/1 'Roboto Mono',monospace;letter-spacing:.24em;text-transform:uppercase;background:none;border:0;padding:8px 0;cursor:pointer;color:var(--mascara)}
 .hush:hover{text-decoration:underline;text-underline-offset:4px}
@@ -184,7 +189,7 @@ figcaption{margin-top:10px;font-size:11.5px;font-style:italic;color:var(--velvet
   .frame{flex:none;min-height:0}
   .finale{grid-template-columns:minmax(0,1fr);grid-template-rows:auto;grid-template-areas:"crown" "text" "portal" "pic";padding-bottom:110px}
   /* tabs become one slim bar along the bottom */
-  .hanky{left:0;display:flex;align-items:center;justify-content:space-between;padding:0 var(--gutter) env(safe-area-inset-bottom);border-top:1px solid #e4e4e6}
+  .hanky{left:0;display:flex;align-items:center;justify-content:space-between;padding:0 var(--gutter) env(safe-area-inset-bottom);border-top:1px solid #dbe4ec}
   .hanky-tea{margin:0;font-size:12px}
   .hanky-row{gap:6px}
   .hanky a{width:30px;height:30px}

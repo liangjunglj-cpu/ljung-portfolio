@@ -229,8 +229,10 @@ figcaption{margin-top:10px;font-size:11.5px;font-style:italic;color:var(--velvet
   .haus:not(.debut){min-height:0}
   .lead,.lead.flip{grid-template-columns:minmax(0,1fr);grid-template-rows:auto;grid-template-areas:"crown" "pic" "text";padding-bottom:40px;padding-top:44px}
   .lead-pic img,.lead-pic video{max-height:calc(70*var(--pump))}
+  .lead-pic.draw{width:auto;justify-self:stretch}
+  .lead-pic.draw img{width:100%}
   .sash{letter-spacing:.18em}
-  .plates{display:flex;flex-direction:column;padding-bottom:56px}
+  .plates{display:flex;flex-direction:column;align-items:stretch;padding-bottom:56px} /* full width before loading, so jumps land right */
   .plates .crown{display:none}
   .ballroom{display:flex;flex-direction:column;align-items:stretch;gap:26px}
   .plates img,.plates .frame img{height:auto;flex:none;min-height:0}

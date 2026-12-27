@@ -53,3 +53,12 @@ document.querySelectorAll('video[data-reel]').forEach((reel) => {
   });
   sylvia.observe(reel);
 });
+
+/* —— a direct link lands again once the fonts are in, unless the reader has already moved —— */
+const landing = location.hash.length > 1 && document.getElementById(location.hash.slice(1));
+if (landing) {
+  let strayed = false;
+  for (const move of ['wheel', 'pointerdown', 'touchstart', 'keydown']) addEventListener(move, () => { strayed = true; }, { once: true, passive: true });
+  const dressed = new Promise((ready) => { if (document.readyState === 'complete') ready(); else addEventListener('load', ready); });
+  Promise.all([dressed, document.fonts.ready]).then(() => { if (!strayed) landing.scrollIntoView({ behavior: 'instant' }); });
+}

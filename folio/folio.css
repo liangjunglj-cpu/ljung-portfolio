@@ -1,4 +1,4 @@
-/* The formal front page: white sheet, monospaced type, five project colours. */
+/* The formal front page: white sheet, monospaced type, six project colours. */
 @import '@fontsource/roboto-mono/latin-400.css';
 @import '@fontsource/roboto-mono/latin-400-italic.css';
 @import '@fontsource/roboto-mono/latin-700.css';
@@ -13,6 +13,7 @@
   --ruby:#ff5a1f;        /* Core Studio 01 */
   --marigold:#ffc35c;    /* Ginkgo */
   --leather:#0a1440;     /* Project Y2K */
+  --wilde:#6fd39b;       /* HORTUS */
   --bath:#cfe9f8;       /* water on the cover */
   --gutter:clamp(18px,2.2vw,36px);
   --strut:.3em;          /* letter spacing of the capital lines */
@@ -112,6 +113,10 @@ article{scroll-margin-top:0}
 .lead-pic img[src*="ue_city"]{aspect-ratio:1920/1030}  /* trims the black bars in the render */
 .lead-pic.draw img,.lead-pic.tall video{width:auto;max-width:100%;object-fit:contain;margin-inline:auto}
 .lead-pic.tall,.lead-pic.draw{width:fit-content;justify-self:center}
+/* the facade you can turn round; a still stands in until the viewer has loaded */
+.compact{display:block;width:100%;height:calc(100*var(--pump) - 210px);min-height:320px;background:none;--poster-color:transparent;--progress-bar-color:var(--mascara)}
+.compact>img{width:100%;height:100%;object-fit:contain}
+.compact .cruise{position:absolute;right:0;top:0;font:700 10px/1 'Roboto Mono',monospace;letter-spacing:.2em;text-transform:uppercase;color:var(--mascara);background:var(--wilde);border:0;padding:12px 14px;cursor:pointer}
 figure img{mix-blend-mode:multiply} /* white drawing sheets take the page colour */
 figcaption{margin-top:10px;font-size:11.5px;font-style:italic;color:var(--velvet)}
 .hush{position:absolute;right:0;bottom:-4px;font:700 10px/1 'Roboto Mono',monospace;letter-spacing:.24em;text-transform:uppercase;background:none;border:0;padding:8px 0;cursor:pointer;color:var(--mascara)}

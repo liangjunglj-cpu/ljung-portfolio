@@ -32,7 +32,7 @@
      its engine. hover = what it does, click a nut = jump to it */
   if (page === 'tools') {
     const host = el('arcade-tree',
-      '<div class="at-box"><div class="at-head mono"><span>A.0 · THE FAMILY TREE — LIVE</span>' +
+      '<div class="at-box"><div class="at-head mono"><span>A.0 · HOW THE TOOLS CONNECT</span>' +
       '<span id="at-info">HOVER A NODE · CLICK A NUT TO JUMP TO IT</span></div>' +
       '<canvas id="at-canvas"></canvas></div>', 'section');
     const marquee = document.querySelector('.marquee');
@@ -45,16 +45,16 @@
     resize(); addEventListener('resize', resize); addEventListener('load', resize);
 
     const N = [
-      { l: 'CLAUDE',     x: .50, y: .48, hub: 1, i: 'every nut speaks MCP to the same model — one conversation, many canvases' },
+      { l: 'CLAUDE',     x: .50, y: .48, hub: 1, i: 'all of these tools connect to the same model over MCP' },
       { l: 'WASP-MCP',   x: .15, y: .20, a: '#p-wasp',     i: 'places real components on the live grasshopper canvas' },
-      { l: 'ALMOND',     x: .13, y: .76, a: '#p-almond',   i: 'composes in rhino from verified parts, then survives its own structural solver' },
-      { l: 'CHESTNUT',   x: .35, y: .12, a: '#p-chestnut', i: 'a sentence becomes a gaussian-splat world you can walk in vr' },
-      { l: 'UNREAL-MCP', x: .65, y: .12, a: '#p-unreal',   i: 'scene, light and camera in ue5 — the cinematic end of the loop' },
-      { l: 'GINKGO',     x: .85, y: .20, a: '#p-ginkgo',   i: 'compiles whole games — intent → solver → deterministic ue 5.8 plan' },
-      { l: 'BETELNUT',   x: .87, y: .76, a: '#p-betelnut', i: 'map-first geospatial synthesis for planners, in the browser' },
+      { l: 'ALMOND',     x: .13, y: .76, a: '#p-almond',   i: 'builds in rhino from real parts and checks the structure' },
+      { l: 'CHESTNUT',   x: .35, y: .12, a: '#p-chestnut', i: 'turns a sentence into a world you can walk through in vr' },
+      { l: 'UNREAL-MCP', x: .65, y: .12, a: '#p-unreal',   i: 'sets up scenes, light and cameras in ue5' },
+      { l: 'GINKGO',     x: .85, y: .20, a: '#p-ginkgo',   i: 'builds places in ue 5.8 from a written description' },
+      { l: 'BETELNUT',   x: .87, y: .76, a: '#p-betelnut', i: 'planning tool for architects, on a map in the browser' },
       { l: 'RHINO / GH', x: .28, y: .50, eng: 1, i: 'native frame solver · karamba optional · wasp aggregation' },
-      { l: 'UE 5.8',     x: .72, y: .50, eng: 1, i: 'the shared target: archviz light, cinematics, playable worlds' },
-      { l: 'BROWSER',    x: .50, y: .87, eng: 1, i: 'webxr walks, geojson maps — and this site itself' }
+      { l: 'UE 5.8',     x: .72, y: .50, eng: 1, i: 'where the scenes are lit, filmed and played' },
+      { l: 'BROWSER',    x: .50, y: .87, eng: 1, i: 'vr walks, maps and this website' }
     ];
     const E = [[0,1],[0,2],[0,3],[0,4],[0,5],[0,6],[1,7],[2,7],[3,9],[4,8],[5,8],[6,9]];
 
@@ -84,7 +84,7 @@
         const d = Math.hypot(mx - x, my - y);
         if (d < hd) { hd = d; hot = n; }
       }
-      if (info) info.textContent = hot ? ('// ' + hot.l + ' — ' + hot.i) : 'HOVER A NODE · CLICK A NUT TO JUMP TO IT';
+      if (info) info.textContent = hot ? (hot.l + ' · ' + hot.i) : 'HOVER A NODE · CLICK A NUT TO JUMP TO IT';
       cv.style.cursor = hot && hot.a ? 'pointer' : 'default';
       // edges + packets
       for (let k = 0; k < E.length; k++) {
@@ -351,8 +351,8 @@
           ctx.fillStyle = '#FF4D00';
           ctx.beginPath(); ctx.arc(cx, cy, 4.4 * devicePixelRatio, 0, 7); ctx.fill();
           if (info) info.textContent = hot
-            ? '// ' + hot.label + ' · STAMPED ' + fmt(hot.ts)
-            : '// EVERY STAMP IN YOUR PASSPORT, ORBITING · ROOMS ARE PAPER · STATIONS ARE ICE · SECRETS ARE FIRE';
+            ? hot.label + ' · STAMPED ' + fmt(hot.ts)
+            : 'EVERY STAMP IN YOUR PASSPORT';
         })(0);
       }
 
@@ -360,13 +360,13 @@
       const ordered = stamps.slice().sort((a, b) => a.ts - b.ts);
       const pad = (s2, n2) => (s2 + ' ').padEnd(n2, '·');
       const lines = [];
-      lines.push('LJ PASSPORT — REPRINTED ' + fmt(Date.now()));
+      lines.push('LJ PASSPORT · REPRINTED ' + fmt(Date.now()));
       lines.push('liangjunglj-cpu.github.io/ljung-portfolio');
       lines.push('────────────────────────────────────────');
       ordered.forEach(s2 => lines.push(pad(s2.label, 32) + ' ' + fmt(s2.ts)));
       lines.push('────────────────────────────────────────');
       lines.push('17/17 · EVERY ROOM · EVERY STATION · EVERY SECRET');
-      lines.push('FOR THE ONES WHO LOOKED — THANK YOU.');
+      lines.push('THANK YOU FOR LOOKING AROUND.');
       const receipt = lines.join('\n');
       const pre = document.getElementById('six-receipt');
       if (pre) pre.textContent = receipt;

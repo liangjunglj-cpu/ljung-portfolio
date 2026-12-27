@@ -14,7 +14,7 @@ export function createArchive(items, { z = -142 } = {}) {
   const plinth = box(W - 0.2, baseH, depth - 0.1, mat.ink, { edges: false }); plinth.position.set(0, baseH / 2, 0); group.add(plinth);
   const head = label('INDEX', { size: 0.42, font: 'disp', anchorX: 'left', anchorY: 'bottom' });
   head.position.set(-W / 2, baseH + H + 0.12, 0); group.add(head);
-  const headSub = label('TWELVE DRAWERS · 2024 — 2026 · PULL ONE OPEN', { size: 0.075, font: 'mono', anchorX: 'right', anchorY: 'bottom', color: COLORS.soft });
+  const headSub = label('TWELVE DRAWERS · 2024 TO 2026 · PULL ONE OPEN', { size: 0.075, font: 'mono', anchorX: 'right', anchorY: 'bottom', color: COLORS.soft });
   headSub.position.set(W / 2, baseH + H + 0.14, 0); group.add(headSub);
 
   const loader = new THREE.TextureLoader();

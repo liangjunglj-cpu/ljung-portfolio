@@ -242,7 +242,7 @@
       viewer.rotation.x = Math.PI; // Marble/3DGS Y-down → three.js Y-up
       scene.add(viewer);
       const n = viewer.splatMesh?.getSplatCount?.() || 0;
-      if (statusEl) statusEl.textContent = 'LIVE · ' + n.toLocaleString() + ' GAUSSIANS · WORLD LABS MARBLE → SPZ';
+      if (statusEl) statusEl.textContent = 'LIVE · ' + n.toLocaleString() + ' GAUSSIANS · WORLD LABS MARBLE';
 
       let angle = 0, targetAngle = 0, radius = 4.6, height = 1.4;
       // debug/verification hook (harmless in production)
@@ -444,11 +444,11 @@
       const u = W / 1000; // unit scale
       // phase text
       let phase;
-      if (t < .22) phase = '01 SPEAK · PROMPT → INTENT';
+      if (t < .22) phase = '01 SPEAK · READING THE PROMPT';
       else if (t < .45) phase = '02 PLACE · COMPONENTS ON THE LIVE CANVAS';
       else if (t < .82) phase = '03 RUN · WASP AGGREGATION';
-      else phase = '04 SEE · VIEWPORT CAPTURE → CLAUDE';
-      if (phaseEl) phaseEl.textContent = '// SIMULATION · ' + phase;
+      else phase = '04 SEE · CAPTURE SENT TO CLAUDE';
+      if (phaseEl) phaseEl.textContent = 'SIMULATION · ' + phase;
       // prompt line
       const nChars = Math.floor(Math.min(1, t / .2) * PROMPT.length);
       ctx.font = (13 * u * 1.6) + 'px ' + MONO;
@@ -503,7 +503,7 @@
         ctx.strokeStyle = '#FF4D00'; ctx.lineWidth = 3 * u;
         ctx.strokeRect(8 * u, 8 * u, W - 16 * u, H - 16 * u);
         ctx.fillStyle = '#FF7A2F'; ctx.font = (11 * u * 1.6) + 'px ' + MONO;
-        ctx.fillText('CAPTURE → CLAUDE · CRITIQUE · ITERATE', 30 * u, H - 34 * u);
+        ctx.fillText('CAPTURE SENT BACK TO CLAUDE', 30 * u, H - 34 * u);
       }
     }
     requestAnimationFrame(draw);
@@ -526,7 +526,7 @@
       else if (t < .5) { phase = '02 SIMULATE · NATIVE FRAME SOLVER'; sag = Math.min(1, (t - .25) / .12); }
       else if (t < .68) { phase = '03 CRITIQUE · MID-SPAN OVERSTRESSED'; sag = 1; }
       else { phase = '04 REGENERATE · ARCH FOUND, CHECKS PASS'; sag = 1; corrected = Math.min(1, (t - .68) / .14); }
-      if (phaseEl) phaseEl.textContent = '// SIMULATION · ' + phase;
+      if (phaseEl) phaseEl.textContent = 'SIMULATION · ' + phase;
       const x0 = W * .12, x1 = W * .88, yBase = H * .55;
       const reveal = t < .25 ? Math.min(1, t / .2) : 1;
       const pts = [];
@@ -611,7 +611,7 @@
       else if (t < .5) { phase = '02 ASK · "WITHIN 200M OF THE SITE?"'; bufR = Math.min(1, (t - .22) / .2); }
       else if (t < .78) { phase = '03 SYNTHESIZE · BUFFER ∩ PARCELS'; bufR = 1; }
       else { phase = '04 DECIDE · TRAFFIC ON CUSTOM MODELS'; bufR = 1; }
-      if (phaseEl) phaseEl.textContent = '// SIMULATION · ' + phase;
+      if (phaseEl) phaseEl.textContent = 'SIMULATION · ' + phase;
       // grid
       ctx.strokeStyle = 'rgba(232,228,220,.07)'; ctx.lineWidth = 1;
       for (let x = 0; x < W; x += 56 * u) { ctx.beginPath(); ctx.moveTo(x, 0); ctx.lineTo(x, H); ctx.stroke(); }
@@ -730,12 +730,12 @@
       ctx.clearRect(0, 0, W, H);
       const u = W / 1000;
       let phase;
-      if (el < 1.6) phase = '01 COMPILE · INTENT → GAMEMANIFEST';
+      if (el < 1.6) phase = '01 COMPILE · WRITING THE MANIFEST';
       else if (el < 4.4) { phase = '02 SOLVE · ZONES SETTLING'; solveStep(.16); iter++; }
       else if (el < 6.0) phase = '03 REALIZE · DETERMINISTIC UE 5.8 PLAN';
       else phase = '04 VERIFY · TRAVERSAL + EVIDENCE';
       if (el > 14) { reseed(seed + 1); return; }
-      if (phaseEl) phaseEl.textContent = '// LIVE SOLVER · ' + phase + ' · SEED ' + String(seed).padStart(4, '0') + ' · CLICK TO RESEED';
+      if (phaseEl) phaseEl.textContent = 'LIVE SOLVER · ' + phase + ' · SEED ' + String(seed).padStart(4, '0') + ' · CLICK TO RESEED';
       // intent line typing
       const nChars = Math.floor(Math.min(1, el / 1.4) * INTENT.length);
       ctx.font = (11 * u * 1.6) + 'px ' + MONO;

@@ -471,15 +471,15 @@ function pickType(r, row) {
 /* ───────────────────────── easter eggs ───────────────────────── */
 // local frame: +X faces the walkway, origin on the ground at the centre of the plot.
 const EGGS = [
-  { id: 'sail', title: 'Build week — bamboo and sail', tag: 'BUILD WEEK · BAMBOO + SAIL', href: 'art.html', side: -1, a: 15.5, z: -8, hx: 4.5, hz: 4.5, hy: 11 },
-  { id: 'atelier', title: 'Atelier 07 — Almond daylight study', tag: 'ALMOND · ATELIER 07', href: 'tools.html#p-almond', side: 1, a: 17.5, z: -27, hx: 6, hz: 7.5, hy: 9 },
-  { id: 'wasp', title: 'wasp-mcp — discrete aggregation', tag: 'WASP-MCP · AGGREGATION', href: 'tools.html#p-wasp', side: -1, a: 18, z: -45, hx: 6.5, hz: 6.5, hy: 13 },
-  { id: 'w3', title: 'Ginkgo W3 — stilt lattice', tag: 'GINKGO W3 · STILT LATTICE', href: 'tools.html#p-ginkgo', side: 1, a: 18.5, z: -62, hx: 7, hz: 9, hy: 8 },
-  { id: 'arcc', title: 'Almond — ARCC Tower', tag: 'ALMOND · ARCC TOWER', href: 'tools.html#p-almond', side: -1, a: 19.5, z: -77, hx: 8, hz: 9, hy: 27 },
-  { id: 'studio', title: 'Core Studio 01 — MoMA Singapore, the inverted pyramid', tag: 'CS1 · MOMA SINGAPORE', href: 'studio1.html', side: 1, a: 19.5, z: -87.5, hx: 8, hz: 10, hy: 13 },
-  { id: 'w6', title: 'Ginkgo W6 — hull stack', tag: 'GINKGO W6 · HULL STACK', href: 'tools.html#p-ginkgo', side: -1, a: 20, z: -137.5, hx: 8, hz: 10, hy: 18 },
-  { id: 'museum', title: 'Museum of Memories — Diomede archive', tag: 'MOM · MUSEUM OF MEMORIES', href: 'museum.html', side: 1, a: 19.5, z: -156, hx: 8, hz: 8, hy: 18 },
-  { id: 'w4', title: 'Ginkgo W4 — plug-in spine', tag: 'GINKGO W4 · PLUG-IN SPINE', href: 'tools.html#p-ginkgo', side: -1, a: 20.5, z: -175, hx: 6, hz: 14, hy: 24 }
+  { id: 'sail', title: 'Build week, bamboo and sail', tag: 'BUILD WEEK · BAMBOO + SAIL', href: 'art.html', side: -1, a: 15.5, z: -8, hx: 4.5, hz: 4.5, hy: 11 },
+  { id: 'atelier', title: 'Atelier 07, Almond daylight study', tag: 'ALMOND · ATELIER 07', href: 'tools.html#p-almond', side: 1, a: 17.5, z: -27, hx: 6, hz: 7.5, hy: 9 },
+  { id: 'wasp', title: 'wasp-mcp, discrete aggregation', tag: 'WASP-MCP · AGGREGATION', href: 'tools.html#p-wasp', side: -1, a: 18, z: -45, hx: 6.5, hz: 6.5, hy: 13 },
+  { id: 'w3', title: 'Ginkgo W3, stilt lattice', tag: 'GINKGO W3 · STILT LATTICE', href: 'tools.html#p-ginkgo', side: 1, a: 18.5, z: -62, hx: 7, hz: 9, hy: 8 },
+  { id: 'arcc', title: 'Almond, ARCC Tower', tag: 'ALMOND · ARCC TOWER', href: 'tools.html#p-almond', side: -1, a: 19.5, z: -77, hx: 8, hz: 9, hy: 27 },
+  { id: 'studio', title: 'Core Studio 01, MoMA Singapore, the inverted pyramid', tag: 'CS1 · MOMA SINGAPORE', href: 'studio1.html', side: 1, a: 19.5, z: -87.5, hx: 8, hz: 10, hy: 13 },
+  { id: 'w6', title: 'Ginkgo W6, hull stack', tag: 'GINKGO W6 · HULL STACK', href: 'tools.html#p-ginkgo', side: -1, a: 20, z: -137.5, hx: 8, hz: 10, hy: 18 },
+  { id: 'museum', title: 'Museum of Memories, Diomede archive', tag: 'MOM · MUSEUM OF MEMORIES', href: 'museum.html', side: 1, a: 19.5, z: -156, hx: 8, hz: 8, hy: 18 },
+  { id: 'w4', title: 'Ginkgo W4, plug-in spine', tag: 'GINKGO W4 · PLUG-IN SPINE', href: 'tools.html#p-ginkgo', side: -1, a: 20.5, z: -175, hx: 6, hz: 14, hy: 24 }
 ];
 const EGG = {};
 EGG.sail = (B, r) => {

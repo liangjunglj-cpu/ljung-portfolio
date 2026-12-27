@@ -114,8 +114,13 @@ article{scroll-margin-top:0}
 .lead-pic.draw img,.lead-pic.tall video{width:auto;max-width:100%;object-fit:contain;margin-inline:auto}
 .lead-pic.tall,.lead-pic.draw{width:fit-content;justify-self:center}
 /* the facade you can turn round; a still stands in until the viewer has loaded */
-.compact{display:block;width:100%;height:calc(100*var(--pump) - 210px);min-height:320px;background:none;--poster-color:transparent;--progress-bar-color:var(--mascara)}
-.compact>img{width:100%;height:100%;object-fit:contain}
+.compact{display:block;width:100%;height:calc(100*var(--pump) - 236px);min-height:320px;background:none;--poster-color:transparent;--progress-bar-color:var(--mascara);--progress-bar-height:2px}
+.tulle{display:block;width:100%;height:100%;background:var(--chiffon);isolation:isolate}
+.lead-pic .tulle img{width:100%;height:100%;max-height:none;object-fit:contain}
+.compact:not(:defined) .cruise{display:none}
+.corset{display:flex;align-items:center;gap:14px;width:min(100%,430px);margin-top:12px;font:700 10px/1 'Roboto Mono',monospace;letter-spacing:.2em;text-transform:uppercase}
+.corset[hidden]{visibility:hidden}
+.corset input{flex:1;min-width:0;height:28px;accent-color:var(--mascara);cursor:pointer}
 .compact .cruise{position:absolute;right:0;top:0;font:700 10px/1 'Roboto Mono',monospace;letter-spacing:.2em;text-transform:uppercase;color:var(--mascara);background:var(--wilde);border:0;padding:12px 14px;cursor:pointer}
 figure img{mix-blend-mode:multiply} /* white drawing sheets take the page colour */
 figcaption{margin-top:10px;font-size:11.5px;font-style:italic;color:var(--velvet)}
@@ -171,6 +176,8 @@ figcaption{margin-top:10px;font-size:11.5px;font-style:italic;color:var(--velvet
 .plates-duet{grid-template-rows:auto 1fr auto 1fr;grid-template-columns:minmax(0,1.69fr) minmax(0,1fr);grid-template-areas:"crown crown" ". ." "one two" ". .";align-items:end}
 .plates-hush{grid-template-columns:minmax(0,1.14fr) minmax(0,1fr)}
 .plates-duet img{height:auto;flex:none;min-height:0;max-height:calc(100*var(--pump) - 220px);object-fit:contain}
+.plates-ella{grid-template-columns:minmax(0,1.2fr) minmax(0,1fr)}
+.plates-ella img{max-height:calc(100*var(--pump) - 236px)}
 
 /* contact */
 .finale{display:grid;grid-template-columns:minmax(0,3.2fr) minmax(0,4fr) minmax(0,4.8fr);grid-template-rows:auto 1fr;grid-template-areas:"crown crown crown" "pic text portal";gap:clamp(24px,3.4vw,64px);align-items:center;padding-bottom:92px}
@@ -243,7 +250,7 @@ figcaption{margin-top:10px;font-size:11.5px;font-style:italic;color:var(--velvet
 @media print{
   @page{size:A3 landscape;margin:0}
   :root{--pump:2.97mm;--runway:4.2mm;--gutter:9mm}
-  .hanky,.skip,.hush,.marquee-links{display:none!important}
+  .hanky,.skip,.hush,.corset,.cruise,.marquee-links{display:none!important}
   *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
   .haus{min-height:0;height:297mm;break-after:page;overflow:hidden}
   .cv-hold{position:static;height:297mm}

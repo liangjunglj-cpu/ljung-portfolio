@@ -1,4 +1,5 @@
 import './folio.css';
+import '../assets/viewer/compact.js'; // the facade you can turn round
 
 /* —— page number and colour tabs follow the sheet in view —— */
 const hanky = document.querySelector('.hanky');
@@ -52,15 +53,3 @@ document.querySelectorAll('video[data-reel]').forEach((reel) => {
   });
   sylvia.observe(reel);
 });
-
-/* —— the 3D facade: the viewer is fetched when its sheet comes close —— */
-const compact = document.querySelector('.compact');
-if (compact) {
-  const mirror = new IntersectionObserver((parade) => {
-    if (!parade.some((float) => float.isIntersecting)) return;
-    mirror.disconnect();
-    if (demure) compact.removeAttribute('auto-rotate');
-    import(/* @vite-ignore */ new URL('assets/viewer/model-viewer.min.js', document.baseURI).href).catch(() => {});
-  }, { rootMargin: '80% 0px' });
-  mirror.observe(compact);
-}

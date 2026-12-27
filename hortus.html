@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HORTUS | Liang Jung</title>
+<meta name="description" content="HORTUS, a semester at EPFL with RIOT on who pays for new ways of building, by Chen Liang Jung and Ella Bottari.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#ffffff">
+<meta property="og:type" content="website">
+<meta property="og:title" content="HORTUS | Liang Jung">
+<meta property="og:description" content="HORTUS, a semester at EPFL with RIOT on who pays for new ways of building, by Chen Liang Jung and Ella Bottari.">
+<meta property="og:url" content="https://liangjunglj-cpu.github.io/ljung-portfolio/hortus.html">
+<meta property="og:image" content="https://liangjunglj-cpu.github.io/ljung-portfolio/assets/og/hortus.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&family=IBM+Plex+Mono:ital,wght@0,300;0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css?v=12">
+<link rel="stylesheet" href="archive.css?v=2">
+<style>
+.compact{display:block;width:100%;height:min(78vh,760px);min-height:380px;background:#fff;--poster-color:transparent;--progress-bar-color:#111;--progress-bar-height:2px}
+.poly-frame img{background:#fff}
+.tulle{display:block;width:100%;height:100%}
+.poly-frame .tulle img{width:100%;height:100%;object-fit:contain;background:none;cursor:auto}
+.cruise{position:absolute;right:6px;top:6px;font:600 11px/1 'IBM Plex Mono',monospace;letter-spacing:.12em;color:#111;background:#6fd39b;border:0;padding:13px 15px;cursor:pointer}
+.compact:not(:defined) .cruise{display:none}
+.corset{display:flex;align-items:center;gap:14px;max-width:460px;padding:8px 4px 2px;font-size:.66rem;letter-spacing:.14em}
+.corset[hidden]{visibility:hidden}
+.corset input{flex:1;min-width:0;height:28px;accent-color:#111;cursor:pointer}
+.p-gallery{align-items:start}
+@media(min-width:921px){.p-gallery.trio{grid-template-columns:1fr 2fr}.p-gallery.solo{grid-template-columns:1fr}}
+</style>
+</head>
+<body data-page="hortus">
+
+<div class="cursor" aria-hidden="true"></div>
+<div class="cursor-ring" aria-hidden="true"></div>
+<div class="progress" aria-hidden="true"><span></span></div>
+
+<nav class="nav poly">
+  <a class="nav-logo" href="index.html">LJ<span class="blink">_</span></a>
+  <div class="nav-links">
+    <a href="tools.html" data-n="01">tools</a>
+    <a href="studio1.html" data-n="02">studio</a>
+    <a href="art.html" data-n="03">art</a>
+    <a href="museum.html" data-n="04">museum</a>
+    <a href="y2k.html" data-n="05">y2k</a>
+    <a href="index.html#contact" data-n="06">contact</a>
+  </div>
+  <div class="nav-meta mono">ALLSCHWIL, BASEL</div>
+</nav>
+
+<header class="page-hero">
+  <p class="hero-kicker mono reveal">R.07 · EPFL · RIOT, THE ARCHITECTURE OF CONSTRUCTION</p>
+  <h1 class="page-title reveal d1">HORTUS<span class="accent">.</span></h1>
+  <p class="page-sub mono reveal d2">innovation as a commodity, a semester with ella bottari on who pays before a building can be new</p>
+</header>
+
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track mono">
+    <span>HORTUS · INNOVATION AS A COMMODITY · CHEN LIANG JUNG, ELLA BOTTARI · RIOT · EPFL 2026 · </span>
+    <span>HORTUS · INNOVATION AS A COMMODITY · CHEN LIANG JUNG, ELLA BOTTARI · RIOT · EPFL 2026 · </span>
+  </div>
+</div>
+
+<main class="works">
+  <article class="project reveal" id="p-facade">
+    <div class="p-head">
+      <span class="p-num mono">P.01</span>
+      <h3>THE FACADE</h3>
+      <div class="p-tags mono"><span>HERZOG &amp; DE MEURON</span><span>SENN</span><span>2025</span><span>AR</span></div>
+    </div>
+    <div class="p-body">
+      <figure class="p-hero poly-frame"><model-viewer class="compact" src="assets/riot/riot_ar.glb" ios-src="assets/riot/riot_ar.usdz" animation-name="Explode" ar ar-modes="webxr scene-viewer quick-look" camera-controls touch-action="pan-y" camera-orbit="-50deg 78deg 97%" interaction-prompt="none" shadow-intensity="1" alt="3D model of two bays of the HORTUS facade with its layers pulled apart: timber posts, slab edge, insulation, windows, blinds and tilted solar panels"><span slot="poster" class="tulle"><img data-nolb src="assets/riot/riot_ar.jpg" width="2000" height="2400" loading="lazy" alt="The HORTUS facade pulled apart into its layers"></span><button slot="ar-button" class="cruise">Place it in your room</button></model-viewer><label class="corset mono" hidden><span>Together</span><input type="range" min="1" max="4" step=".01" value="4" aria-label="Pull the facade apart"><span>Apart</span></label><figcaption class="mono">TWO BAYS OF THE FACADE IN TWELVE LAYERS · DRAG TO TURN</figcaption></figure>
+      <div class="p-text poly">
+        <p>HORTUS stands in Allschwil, on the edge of Basel. Herzog &amp; de Meuron designed it for the developer Senn as offices for start ups, and the name is short for House of Research, Technologies, Utopia and Sustainability. It has a frame of Swiss beech, floors of timber and rammed earth, and 993 kWp of solar panels across the roof and the facade.</p>
+        <p>I studied it for a semester with <b>Ella Bottari</b> in RIOT at EPFL, in a project we called Innovation as a commodity. Hardly any of its parts were invented for the building. Schumpeter would have called it a new combination, and he also expected that large firms would come to lead that kind of work, which is close to what we found here.</p>
+        <p class="mono small">The slider pulls the layers apart. On a phone the facade can stand in your room at its real height of nine metres, until you pinch it smaller.</p>
+      </div>
+      <div class="p-gallery solo">
+        <figure class="tilt poly-frame"><img width="2400" height="1821" src="assets/riot/riot_hortus_storeys.jpg" alt="Axonometric of HORTUS with its five storeys lifted apart" loading="lazy"><figcaption class="mono">STOREY BY STOREY · 1:500</figcaption></figure>
+      </div>
+    </div>
+  </article>
+
+  <article class="project reveal" id="p-floor">
+    <div class="p-head">
+      <span class="p-num mono">P.02</span>
+      <h3>THE FLOOR</h3>
+      <div class="p-tags mono"><span>EARTH AND TIMBER</span><span>FIRE TEST 2020</span><span>ISOMETRIC 1:100</span></div>
+    </div>
+    <div class="p-body">
+      <figure class="p-hero tilt poly-frame"><img width="2400" height="2216" src="assets/riot/riot_strata_tests.jpg" alt="Line drawings of the field factory where people ram earth by hand, the robot arm at ETH and the fire test in Linz" loading="lazy"><figcaption class="mono">THE FIELD FACTORY, THE ROBOT AT ETH AND THE FIRE TEST IN LINZ</figcaption></figure>
+      <div class="p-text poly">
+        <p>Nobody in Switzerland could simply specify a floor of rammed earth between timber ribs, because no fire norm covered it. In 2020 Senn paid for a test in Linz, where a piece two metres by four passed in minute 61. Two months later the engineers, ZPF, filed a patent on the slab.</p>
+        <p>In July 2021 a robot arm at ETH rammed one element in eighteen minutes. The architects were not convinced, and from 2023 about ten people per shift compacted some eight hundred elements by hand, in a field factory 200 metres from the site, with 76 percent of the earth dug from the same ground. The robot test led to a company, rematter, which holds the patent today, and Lehmit, the firm that sells the slab, has opposed it since May 2025.</p>
+        <p class="mono small">The carbon figures on the second drawing are our own calculation and have not been certified.</p>
+      </div>
+      <div class="p-gallery">
+        <figure class="tilt poly-frame"><img width="1695" height="2400" src="assets/riot/riot_strata.jpg" alt="One corner of HORTUS in isometric with six numbered innovations drawn around it" loading="lazy"><figcaption class="mono">SIX NEW IDEAS, ONE CORNER OF HORTUS · 1:100</figcaption></figure>
+        <figure class="tilt poly-frame"><img width="1695" height="2400" src="assets/riot/riot_hortus_apart.jpg" alt="HORTUS lifted apart above its site, next to the concrete Main Campus, with carbon per square metre of floor" loading="lazy"><figcaption class="mono">HORTUS TAKEN APART · 1:500, SITE 1:1000</figcaption></figure>
+        <figure class="tilt poly-frame"><img width="1695" height="2400" src="assets/riot/riot_five_jobs.jpg" alt="Five isometric scenes of site work: timber stacks, excavation, a tractor with slabs, a crane lift and fitters" loading="lazy"><figcaption class="mono">WHO BUILT HORTUS, AND HOW · FIVE JOBS ON SITE</figcaption></figure>
+      </div>
+    </div>
+  </article>
+
+  <article class="project reveal" id="p-site">
+    <div class="p-head">
+      <span class="p-num mono">P.03</span>
+      <h3>THE ORDERS</h3>
+      <div class="p-tags mono"><span>CLIENT AS PLANNER</span><span>ONE CLOSED MODEL</span><span>5 AXIS MILL</span></div>
+    </div>
+    <div class="p-body">
+      <figure class="p-hero tilt poly-frame"><img width="2400" height="2004" src="assets/riot/riot_construction_site.jpg" alt="Exploded line drawing of the HORTUS site linking the client, planners, software, timber mill, field factory and crane work" loading="lazy"><figcaption class="mono">HORTUS, A CONSTRUCTION SITE</figcaption></figure>
+      <div class="p-text poly">
+        <p>Senn was the client and also the general planner, so it hired the architects, the engineers and the services planner directly, and it bought the timber before there was a builder. The planners’ models met on one closed platform, without IFC, the open format that would have let anyone read them.</p>
+        <p>The timber contractor, Blumer Lehmann, then drew the frame again in its own software, because the mill in Gossau can only cut from that. Every firm in the chain receives the part of the building it is contracted for, and the federal guidelines of 2023 leave control of the data with the client.</p>
+        <p class="mono small">The people are drawn from site photographs, and the machines are drawn as types.</p>
+      </div>
+      <div class="p-gallery trio">
+        <figure class="tilt poly-frame"><img width="1695" height="2400" src="assets/riot/riot_who_gives_orders.jpg" alt="Diagram of contracts, rules and data between the client, planners, contractors and patent holders" loading="lazy"><figcaption class="mono">WHO GIVES THE ORDERS</figcaption></figure>
+        <figure class="tilt poly-frame"><img width="2400" height="1696" src="assets/riot/riot_software.jpg" alt="Three software models of one bay stacked above each other, beside an operator, machine code and a five axis timber mill" loading="lazy"><figcaption class="mono">WHO HOLDS THE BUILDING AS DATA</figcaption></figure>
+      </div>
+    </div>
+  </article>
+
+  <article class="project reveal" id="p-country">
+    <div class="p-head">
+      <span class="p-num mono">P.04</span>
+      <h3>THE COUNTRY</h3>
+      <div class="p-tags mono"><span>13,057 OFFICES</span><span>MAP 1:700,000</span><span>COST AND CARBON</span></div>
+    </div>
+    <div class="p-body">
+      <figure class="p-hero tilt poly-frame"><img width="2400" height="1697" src="assets/riot/riot_map_offices.jpg" alt="Map of Switzerland with one mark for each architecture office, the large offices as triangles and the schools as rings" loading="lazy"><figcaption class="mono">HEGEMONIES OF ARCHITECTURE EDUCATION AND OFFICES</figcaption></figure>
+      <div class="p-text poly">
+        <p>Each mark on this map is one of the 13,057 architecture offices in Switzerland. ETH and EPFL give out 51 percent of the country’s architecture degrees, and both founders of Herzog &amp; de Meuron taught at ETH from 1999 to 2018. The office has about 500 staff in Basel, and it could stay with one floor for years.</p>
+        <p>The timeline below adds up what the office’s buildings have cost and emitted since 1978, around 17 billion francs and just over a million tonnes of CO₂e by our estimate. HORTUS comes in at about a quarter of the usual carbon per square metre. Innovation of this kind decides who gets to practise architecture, and on what terms.</p>
+        <p class="mono small">Map data: BFS STATENT and STAT TAB, swisstopo. The timeline is by Ella Bottari and me, from published figures and our own estimates.</p>
+      </div>
+      <div class="p-gallery solo">
+        <figure class="tilt poly-frame"><img width="2400" height="1696" src="assets/riot/riot_cost_carbon.jpg" alt="Timeline from 1975 to 2026 with cost climbing above the axis and embodied carbon falling below it" loading="lazy"><figcaption class="mono">WHAT DID THE PROJECTS COST, AND WHAT DID THEY EMIT</figcaption></figure>
+      </div>
+    </div>
+  </article>
+
+  <article class="project reveal" id="p-board">
+    <div class="p-head">
+      <span class="p-num mono">P.05</span>
+      <h3>THE CIRCUIT BOARD</h3>
+      <div class="p-tags mono"><span>CRITICAL ARTEFACT</span><span>EIGHT PARTS</span><span>THREE.JS, MINDAR</span></div>
+    </div>
+    <div class="p-body">
+      <figure class="p-hero tilt poly-frame"><img width="2400" height="1697" src="assets/riot/riot_ar_parts.jpg" alt="Eight parts of HORTUS modelled in colour, from the whole building to a spiral stair, with notes on how to scan the board" loading="lazy"><figcaption class="mono">EIGHT PARTS OF HORTUS ON ONE CIRCUIT BOARD</figcaption></figure>
+      <div class="p-text poly">
+        <p>For the final review our artefact was a recycled circuit board. Scan it with a phone and HORTUS stands on top of it in eight parts, down to the solar cells and the inverter, and each part can be pulled apart by hand.</p>
+        <p>Tapping a layer opens its card, which says whether the size was published, partly drawn by us or disputed between sources. A lot of the building is well documented in magazines and still hard to measure, and we wanted that to be visible in the model.</p>
+        <p class="mono small"><a href="https://hortus-facade-ar.vercel.app" target="_blank" rel="noopener">Open the AR app →</a></p>
+      </div>
+    </div>
+  </article>
+
+  <div class="page-next reveal">
+    <a href="index.html" class="mono">BACK TO THE INDEX</a>
+  </div>
+</main>
+
+<footer class="contact">
+  <p class="colophon mono">© 2026 CHEN LIANG JUNG · <a href="index.html">BACK TO INDEX</a></p>
+</footer>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true">
+  <img alt="">
+  <button class="lb-close mono" aria-label="Close">CLOSE ✕</button>
+</div>
+
+<script type="module" src="assets/viewer/compact.js"></script>
+<script defer src="script.js?v=5"></script>
+<script defer src="fx.js?v=1"></script>
+<script defer src="passport.js?v=3"></script>
+</body>
+</html>

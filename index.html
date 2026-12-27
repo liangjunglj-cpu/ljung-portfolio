@@ -74,8 +74,8 @@
     </div>
 
     <dl class="tally">
-      <div class="tally-head"><dt>17 <b>works and roles</b></dt></div>
-      <div><dt>8 <i>Released or complete</i></dt><dd>***</dd></div>
+      <div class="tally-head"><dt>18 <b>works and roles</b></dt></div>
+      <div><dt>9 <i>Released or complete</i></dt><dd>***</dd></div>
       <div><dt>2 <i>In beta</i></dt><dd>**</dd></div>
       <div><dt>5 <i>In progress</i></dt><dd>*</dd></div>
       <div><dt>2 <i>Open studies</i></dt></div>
@@ -87,6 +87,7 @@
   <div class="cv-run" id="work" tabindex="-1">
     <div class="crown crown-r"><span>Liangjung /2026</span></div>
     <ol class="runway">
+      <li class="slay" style="--glow:var(--wilde)"><time>2026</time><a href="#hortus"><b>HORTUS</b><i>EPFL research on who pays for innovation</i></a><span class="stars" aria-label="Complete">***</span></li>
       <li><time>2026</time><a href="tools.html#p-kern"><b>Kern</b><i>Desktop modeller for solids and NURBS</i></a><span class="stars" aria-label="In beta">**</span></li>
       <li class="slay lip" style="--glow:var(--castro)"><time>2026</time><a href="#museum"><b>Museum of Memories</b><i>Core Studio 02, an archive in the Bering Strait</i></a><span class="stars" aria-label="Complete">***</span></li>
       <li><time>2025</time><a href="tools.html#p-wasp"><b>wasp-mcp</b><i>Grasshopper definitions from a text prompt</i></a><span class="stars" aria-label="Released">***</span></li>
@@ -248,6 +249,31 @@
   </section>
 </article>
 
+<article id="hortus" style="--glow:var(--wilde)" aria-labelledby="h-hortus">
+  <section class="haus lead flip" data-tea="HRT ***" data-look="01/03" data-tab="hortus">
+    <div class="crown"><span>Research</span><span class="crown-mid">EPFL, RIOT</span><span>Liangjung, Bottari /2026</span></div>
+    <div class="lead-text">
+      <h2 class="sash" id="h-hortus">HORTUS</h2>
+      <p class="under">Innovation as a commodity, with Ella Bottari, 2026</p>
+      <p>HORTUS is an office building by Herzog &amp; de Meuron on the edge of Basel, known for its floors of timber and rammed earth. Ella and I spent a semester finding out who had to pay before those floors could exist. No fire norm covered them, so in 2020 the developer, Senn, paid to put one in a furnace in Linz. It passed in the sixty first minute, and two months later the engineers filed a patent on it.</p>
+      <p>A robot arm at ETH could ram one element in eighteen minutes, and in the end about ten people made some eight hundred of them by hand beside the site. Switzerland has around 13,000 architecture offices, and very few have a client who will pay for a test like that, so this kind of innovation stays with the offices that were already large.</p>
+      <dl class="facts"><div><dt>Status</dt><dd>Complete, autumn 2026</dd></div><div><dt>Authors</dt><dd>Chen Liang Jung and Ella Bottari</dd></div><div><dt>Model</dt><dd>Twelve layers of the facade, 6 metres wide and 9 high</dd></div></dl>
+      <a class="go" href="hortus.html">Open the full project →</a>
+    </div>
+    <figure class="lead-pic"><model-viewer class="compact" src="assets/riot/riot_ar.glb" ios-src="assets/riot/riot_ar.usdz" animation-name="Explode" ar ar-modes="webxr scene-viewer quick-look" camera-controls touch-action="pan-y" camera-orbit="-50deg 78deg 97%" interaction-prompt="none" shadow-intensity="1" alt="3D model of two bays of the HORTUS facade with its layers pulled apart: timber posts, slab edge, insulation, windows, blinds and tilted solar panels"><span slot="poster" class="tulle"><img vite-ignore src="assets/riot/riot_ar.jpg" width="2000" height="2400" loading="lazy" alt="The HORTUS facade pulled apart into its layers"></span><button slot="ar-button" class="cruise">Place it in your room</button></model-viewer><label class="corset" hidden><span>Together</span><input type="range" min="1" max="4" step=".01" value="4" aria-label="Pull the facade apart"><span>Apart</span></label><figcaption>The facade in twelve layers. Drag to turn it, or open it on a phone to see it in AR</figcaption></figure>
+  </section>
+  <section class="haus plates plates-duet plates-ella" data-tea="HRT ***" data-look="02/03" data-tab="hortus" aria-label="HORTUS, the building and the tests">
+    <div class="crown"><span>HORTUS</span><span class="crown-mid">The floor and how it was proved</span><span>Liangjung, Bottari /2026</span></div>
+    <figure><img vite-ignore src="assets/riot/riot_hortus_storeys.jpg" width="2400" height="1821" loading="lazy" alt="Axonometric line drawing of HORTUS with its five storeys lifted apart around a courtyard, labelled from the solar roof down to 232 concrete piers"><figcaption>The building opened storey by storey, 1:500</figcaption></figure>
+    <figure><img vite-ignore src="assets/riot/riot_strata_tests.jpg" width="2400" height="2216" loading="lazy" alt="Line drawings of the field factory where people ram earth by hand, the robot arm at ETH and the fire test in Linz"><figcaption>The field factory, the robot at ETH and the fire test in Linz</figcaption></figure>
+  </section>
+  <section class="haus plates plates-duet plates-ella" data-tea="HRT ***" data-look="03/03" data-tab="hortus" aria-label="HORTUS, the country and the site">
+    <div class="crown"><span>HORTUS</span><span class="crown-mid">Who holds what</span><span>Liangjung, Bottari /2026</span></div>
+    <figure><img vite-ignore src="assets/riot/riot_map_offices.jpg" width="2400" height="1697" loading="lazy" alt="Map of Switzerland with one mark for each of its 13,057 architecture offices, the large offices as triangles and the schools as rings"><figcaption>Every architecture office in Switzerland, with the schools. Data: BFS and swisstopo</figcaption></figure>
+    <figure><img vite-ignore src="assets/riot/riot_construction_site.jpg" width="2400" height="2004" loading="lazy" alt="Exploded line drawing of the HORTUS site linking the client, planners, software, timber mill, field factory and crane work"><figcaption>The construction site, from the client to the crane</figcaption></figure>
+  </section>
+</article>
+
 <!-- CONTACT -->
 <section class="haus finale" id="contact" data-tea="JUNG" data-look="/2026" aria-labelledby="h-contact">
   <div class="crown"><span>Portfolio</span><span class="crown-mid">Contact</span><span>Liangjung /2026</span></div>
@@ -275,6 +301,7 @@
     <a href="#studio" data-for="studio" style="--glow:var(--ruby)" aria-label="Core Studio 01" title="Core Studio 01"></a>
     <a href="#ginkgo" data-for="ginkgo" style="--glow:var(--marigold)" aria-label="Ginkgo" title="Ginkgo"></a>
     <a href="#y2k" data-for="y2k" style="--glow:var(--leather)" aria-label="Project Y2K" title="Project Y2K"></a>
+    <a href="#hortus" data-for="hortus" style="--glow:var(--wilde)" aria-label="HORTUS" title="HORTUS"></a>
   </div>
 </nav>
 

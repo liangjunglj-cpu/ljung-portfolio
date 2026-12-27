@@ -26,8 +26,10 @@
   const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
   /* ———————————————————————— plain index ———————————————————————— */
+  /* newer than the arcade capsules, so it only appears in the list */
+  const debutante = { id: 'hortus', no: String(ITEMS.length + 1), title: 'HORTUS', cat: 'Research', yr: '2026', href: 'hortus.html', about: 'EPFL studio with Ella Bottari on who pays for new construction, with a facade you can open in AR.' };
   const tb = document.getElementById('idx-body');
-  if (tb) tb.innerHTML = ITEMS.map(it =>
+  if (tb) tb.innerHTML = [...ITEMS, debutante].map(it =>
     `<tr id="row-${it.id}"><td class="no">${it.no}</td><td class="ti"><a href="${it.href}">${esc(it.title)}</a></td>` +
     `<td class="cat">${esc(it.cat)}</td><td class="ab">${esc(it.about)}</td><td class="yr">${it.yr}</td></tr>`).join('');
 

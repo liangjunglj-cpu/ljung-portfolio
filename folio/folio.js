@@ -54,11 +54,13 @@ document.querySelectorAll('video[data-reel]').forEach((reel) => {
   sylvia.observe(reel);
 });
 
-/* —— a direct link lands again once the fonts are in, unless the reader has already moved —— */
+/* —— a direct link holds its sheet while the page settles (late fonts change its length), until the reader moves —— */
 const landing = location.hash.length > 1 && document.getElementById(location.hash.slice(1));
 if (landing) {
-  let strayed = false;
-  for (const move of ['wheel', 'pointerdown', 'touchstart', 'keydown']) addEventListener(move, () => { strayed = true; }, { once: true, passive: true });
-  const dressed = new Promise((ready) => { if (document.readyState === 'complete') ready(); else addEventListener('load', ready); });
-  Promise.all([dressed, document.fonts.ready]).then(() => { if (!strayed) landing.scrollIntoView({ behavior: 'instant' }); });
+  const ruler = new ResizeObserver(() => landing.scrollIntoView({ behavior: 'instant' }));
+  const release = () => ruler.disconnect();
+  for (const move of ['wheel', 'pointerdown', 'touchstart', 'keydown']) addEventListener(move, release, { once: true, passive: true });
+  const settle = () => setTimeout(release, 3000);
+  if (document.readyState === 'complete') settle(); else addEventListener('load', settle, { once: true });
+  ruler.observe(document.body);
 }

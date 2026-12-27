@@ -1,12 +1,30 @@
 # ljung-portfolio
 
-Portfolio for Chen Liang Jung. The home page is a **scroll-driven three.js world** — a white architectural
-study model with black ink edges and one orange line running through it. The other rooms are static pages in
-the same white/black "living archive" skin (`archive.css` over the older `styles.css`).
+Portfolio for Chen Liang Jung. There are two ways in:
 
-## The world (`index.html` → `world/`)
+- **`index.html`** is the formal front page: a CV, an index of work and five selected projects.
+- **`world.html`** is the scroll driven three.js world: a white architectural study model with black ink edges and
+  one orange line running through it.
 
-Scroll walks the camera along one path; each HTML chapter in `index.html` pins a shot.
+The other rooms are static pages in the white/black "living archive" skin (`archive.css` over the older `styles.css`).
+
+## The front page (`index.html` + `folio/`)
+
+| Part | How it works |
+|---|---|
+| Cover | The Museum of Memories cube as a soft blue square, mostly below a waterline, with one lit room and the name small inside. Inline SVG; the name is Inter Tight 600 converted to outlines, so no extra font is loaded |
+| CV and index | The left side is sticky while the index scrolls past it and off the page, to show that the list goes on |
+| Colour | Each of the five selected projects owns one colour, set with `--glow` in `index.html` |
+| Stars | `***` released or complete, `**` beta, `*` in progress. Keep the counts in the CV tally in step with the index |
+| Page tabs | `folio/folio.js` updates the page code and colour tabs from `data-tea`, `data-look` and `data-tab` on each sheet |
+| Films | Loaded only when on screen, each with a pause button, paused by default for reduced motion |
+| Old links | `index.html#s-arcade` and the other world anchors redirect to `world.html` |
+
+To change a selected project, edit its `<article>`, its row in the index (`class="slay"`) and its tab in `.hanky`.
+
+## The world (`world.html` → `world/`)
+
+Scroll walks the camera along one path; each HTML chapter in `world.html` pins a shot.
 
 | Station | What's there | Code |
 |---|---|---|
@@ -41,7 +59,7 @@ Scroll walks the camera along one path; each HTML chapter in `index.html` pins a
 ```powershell
 npm install
 npm run dev      # http://localhost:5173  ·  machine lab: /lab.html?m=claw|capsule|bricks|hockey|photos|trees|city
-npm run build    # dist/ = bundled world + every static room copied as-is
+npm run build    # dist/ = bundled front page and world + every static room copied as-is
 ```
 
 Deploy is `.github/workflows/pages.yml` (build → GitHub Pages). It needs a one-time switch in the repo:

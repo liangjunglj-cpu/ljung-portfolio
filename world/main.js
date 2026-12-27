@@ -125,7 +125,7 @@ function boot() {
     const dot = new THREE.Mesh(new THREE.BoxGeometry(0.22, 0.22, 0.22), kit.mat.orange);
     dot.position.set(title.position.x + b[2] + 0.18, 0.11, title.position.z); dot.castShadow = true; entrance.add(dot);
   });
-  const plate = kit.label('ARCHITECTURE × AI × ART  —  SUTD · B.ARCH ’28  —  SINGAPORE / LAUSANNE', { size: 0.11, font: 'mono', anchorX: 'left', color: kit.COLORS.ink });
+  const plate = kit.label('ARCHITECTURE, SOFTWARE AND ART  ·  SUTD B.ARCH ’28  ·  SINGAPORE / LAUSANNE', { size: 0.11, font: 'mono', anchorX: 'left', color: kit.COLORS.ink });
   plate.rotation.x = -Math.PI / 2; plate.position.set(-4.9, 0.006, -3.3); entrance.add(plate);
   const plinthLine = kit.line(V(-5.1, 0.006, -3.6), V(4.6, 0.006, -3.6), kit.mat.lineOrange); entrance.add(plinthLine);
   const scale = kit.label('0      1      2      5 M', { size: 0.08, font: 'mono', anchorX: 'left', color: kit.COLORS.soft });
@@ -252,9 +252,9 @@ function boot() {
   function pickables() { return [...latest.hitTargets, ...arcade.hitTargets(), ...archive.hitTargets(), ...gallery.hitTargets, ...((env.city && env.city.hitTargets) || [])]; }
   function describe(obj) {
     for (let o = obj; o; o = o.parent) {
-      if (o.userData.kind === 'screen') { const w = LATEST[o.userData.idx]; return { kind: 'screen', idx: o.userData.idx, label: `${w.no} ${w.title} — open the room` }; }
-      if (o.userData.bay) { const b = o.userData.bay; return { kind: 'bay', idx: arcade.bays.indexOf(b), label: `${b.spec.no} ${b.spec.title} — click to play` }; }
-      if (o.userData.item) { const it = o.userData.item; return { kind: 'drawer', id: it.id, label: `${it.no} ${it.title} — open` }; }
+      if (o.userData.kind === 'screen') { const w = LATEST[o.userData.idx]; return { kind: 'screen', idx: o.userData.idx, label: `${w.no} ${w.title}, open the project` }; }
+      if (o.userData.bay) { const b = o.userData.bay; return { kind: 'bay', idx: arcade.bays.indexOf(b), label: `${b.spec.no} ${b.spec.title}, click to play` }; }
+      if (o.userData.item) { const it = o.userData.item; return { kind: 'drawer', id: it.id, label: `${it.no} ${it.title}, open` }; }
       if (o.userData.egg) { const g = o.userData.egg; return { kind: 'egg', id: g.id, href: g.href, label: `EGG · ${g.title}` }; }
       if (o.userData.art) { const a = o.userData.art; return { kind: 'art', id: a.id, art: a, label: `ART · ${a.cap.length > 48 ? a.cap.slice(0, 46) + '…' : a.cap}` }; }
     }

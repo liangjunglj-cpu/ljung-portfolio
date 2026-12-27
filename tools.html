@@ -3,13 +3,13 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>The Nuts — Tools · Liang Jung</title>
-<meta name="description" content="wasp-mcp, Almond, Chestnut, Ginkgo, Betelnut, Kern — AI tools for computational design by Liang Jung.">
+<title>The Nuts | Tools by Liang Jung</title>
+<meta name="description" content="wasp-mcp, Almond, Chestnut, Ginkgo, Betelnut and Kern, software for architects by Liang Jung.">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <meta name="theme-color" content="#ffffff">
 <meta property="og:type" content="website">
-<meta property="og:title" content="The Nuts — Tools · Liang Jung">
-<meta property="og:description" content="wasp-mcp, Almond, Chestnut, Ginkgo, Betelnut, Kern — AI tools for computational design by Liang Jung.">
+<meta property="og:title" content="The Nuts | Tools · Liang Jung">
+<meta property="og:description" content="wasp-mcp, Almond, Chestnut, Ginkgo, Betelnut and Kern, software for architects by Liang Jung.">
 <meta property="og:url" content="https://liangjunglj-cpu.github.io/ljung-portfolio/tools.html">
 <meta property="og:image" content="https://liangjunglj-cpu.github.io/ljung-portfolio/assets/og/tools.jpg">
 <meta name="twitter:card" content="summary_large_image">
@@ -41,13 +41,13 @@
 <header class="page-hero">
   <p class="hero-kicker mono reveal">R.01 · AI × COMPUTATIONAL DESIGN TOOLING</p>
   <h1 class="page-title reveal d1 vt-tools">THE NUTS<span class="accent">.</span></h1>
-  <p class="page-sub mono reveal d2">wasp-mcp · almond · chestnut · unreal-mcp · ginkgo · betelnut · kern — a family of tools that let language models draw, aggregate, simulate, film, compile and inhabit</p>
+  <p class="page-sub mono reveal d2">the software i write alongside studio, most of it for rhino, grasshopper and unreal</p>
 </header>
 
 <div class="marquee" aria-hidden="true">
   <div class="marquee-track mono">
-    <span>SPEAK → PLACE → RUN → SEE — GENERATE → SIMULATE → CRITIQUE → REGENERATE — PROMPT → SPLAT → COLLIDER → INHABIT — COMPILE → SOLVE → REALIZE → VERIFY — LOAD → ASK → SYNTHESIZE → DECIDE — </span>
-    <span>SPEAK → PLACE → RUN → SEE — GENERATE → SIMULATE → CRITIQUE → REGENERATE — PROMPT → SPLAT → COLLIDER → INHABIT — COMPILE → SOLVE → REALIZE → VERIFY — LOAD → ASK → SYNTHESIZE → DECIDE — </span>
+    <span>WASP-MCP · ALMOND · CHESTNUT · UNREAL-MCP · GINKGO · BETELNUT · KERN · </span>
+    <span>WASP-MCP · ALMOND · CHESTNUT · UNREAL-MCP · GINKGO · BETELNUT · KERN · </span>
   </div>
 </div>
 
@@ -63,17 +63,17 @@
     <div class="p-body">
       <div class="p-hero sim-stage poly-frame">
         <canvas id="sim-wasp"></canvas>
-        <div class="sim-hud mono"><span id="sim-wasp-phase">// SIMULATION · TEXT PROMPT → LIVE CANVAS</span></div>
+        <div class="sim-hud mono"><span id="sim-wasp-phase">SIMULATION · TEXT PROMPT TO CANVAS</span></div>
       </div>
       <div class="steps" data-steps>
-        <div class="step poly"><span class="mono st-num">01 · SPEAK</span><p>You describe the definition in plain language. Claude resolves it against <b>evidence-backed component knowledge</b> — every node it knows, it knows from documentation, not guesswork.</p></div>
-        <div class="step poly"><span class="mono st-num">02 · PLACE</span><p>Components land on the <b>live Grasshopper canvas</b>, wired and auto-organised into legible clusters — with <b>explained notes</b> beside each group, so the definition teaches you as it builds itself.</p></div>
-        <div class="step poly"><span class="mono st-num">03 · RUN</span><p><b>Wasp discrete aggregation</b> executes on the canvas — parts, rules, stochastic growth — geometry the model composed but Grasshopper computes. Nothing is faked in a chat window.</p></div>
-        <div class="step poly"><span class="mono st-num">04 · SEE</span><p><b>Viewport capture feeds back to the model</b> — it looks at what it made, critiques it, and iterates. The loop that makes it a collaborator, not a code generator.</p></div>
+        <div class="step poly"><span class="mono st-num">01 · SPEAK</span><p>You describe the definition you want in plain language. Claude looks the components up in a <b>knowledge base taken from their documentation</b> before it uses them.</p></div>
+        <div class="step poly"><span class="mono st-num">02 · PLACE</span><p>The components are placed on the <b>live Grasshopper canvas</b>, wired and grouped, with a <b>note beside each group</b> so you can learn from the definition afterwards.</p></div>
+        <div class="step poly"><span class="mono st-num">03 · RUN</span><p><b>Wasp</b> runs the aggregation on the canvas from the parts and rules the model has set up, and Grasshopper does the computing.</p></div>
+        <div class="step poly"><span class="mono st-num">04 · SEE</span><p>A <b>capture of the viewport goes back to the model</b>, so it can look at what it made, criticise it and try again.</p></div>
       </div>
       <div class="p-text poly">
-        <p>Why it's different: MCPs for CAD usually generate scripts blind. wasp-mcp works <em>on the canvas itself</em> — the model places real components, runs real solvers, and sees real output. Published on Food4Rhino and the Rhino Package Manager; installable with one PowerShell command.</p>
-        <p class="mono small">PYTHON FASTMCP ⇄ TCP 8090 ⇄ .GHA BRIDGE ⇄ GH_DOCUMENT API</p>
+        <p>Most tools that link a language model to CAD write a script without seeing the result. wasp-mcp works on the Grasshopper canvas itself, so you can open the definition afterwards and change it by hand. It is published on Food4Rhino and in the Rhino Package Manager, and installs with one PowerShell command.</p>
+        <p class="mono small">PYTHON FASTMCP · TCP 8090 · .GHA BRIDGE · GH_DOCUMENT API</p>
         <div class="p-links mono">
           <a href="https://github.com/liangjunglj-cpu/wasp-mcp" target="_blank" rel="noopener">GITHUB ↗</a>
           <a href="https://www.food4rhino.com/en/app/wasp" target="_blank" rel="noopener">WASP · FOOD4RHINO ↗</a>
@@ -91,22 +91,22 @@
     <div class="p-head">
       <span class="p-num mono">T.02</span>
       <h3>ALMOND</h3>
-      <div class="p-tags mono"><span>V0.8 STABLE · PYPI + RHINO PACKAGE MANAGER</span><span>CLAUDE → RHINO MCP</span><span>OWN STRUCTURAL SOLVER</span></div>
+      <div class="p-tags mono"><span>V0.8 STABLE · PYPI + RHINO PACKAGE MANAGER</span><span>MCP FOR RHINO 8</span><span>OWN STRUCTURAL SOLVER</span></div>
     </div>
     <div class="p-body">
       <div class="p-hero sim-stage poly-frame">
         <canvas id="sim-almond"></canvas>
-        <div class="sim-hud mono"><span id="sim-almond-phase">// SIMULATION · GENERATE → SIMULATE → CRITIQUE → REGENERATE</span></div>
+        <div class="sim-hud mono"><span id="sim-almond-phase">SIMULATION · MODEL, CHECK, RESIZE</span></div>
       </div>
       <div class="steps" data-steps>
-        <div class="step poly"><span class="mono st-num">01 · GENERATE</span><p>Claude composes in Rhino from <b>verified parts</b>: a library of 50 models that each carry a passport of real dimensions and clearances, and a <b>scene ledger</b> that remembers what is already placed, so the model queries the room instead of guessing it.</p></div>
-        <div class="step poly"><span class="mono st-num">02 · SIMULATE</span><p>Since 0.7, Almond runs <b>its own 3D frame solver</b> inside Rhino: floor and furniture loads, Eurocode load combinations, rigid or pinned joints, buckling and sway. Karamba is now optional, not required. Gravity is still not optional.</p></div>
-        <div class="step poly"><span class="mono st-num">03 · CRITIQUE</span><p>A <b>results panel names every member, support and load case</b>: how hard each is working, how far it bends against its limit, and a plain pass or fail. The model reads those numbers and argues with them before touching the geometry again.</p></div>
-        <div class="step poly"><span class="mono st-num">04 · REGENERATE</span><p>A failing section is stepped up and the frame re-run until the checks pass: a <b>sizing loop</b> the model can defend line by line. AI that can show its working.</p></div>
+        <div class="step poly"><span class="mono st-num">01 · GENERATE</span><p>Claude builds in Rhino from a <b>library of 144 models</b> with real dimensions and clearances. A <b>scene ledger</b> records what has been placed, so the model can look up the room before adding to it.</p></div>
+        <div class="step poly"><span class="mono st-num">02 · SIMULATE</span><p>Almond has had <b>its own 3D frame solver</b> since version 0.7. It covers floor and furniture loads, Eurocode load combinations, rigid and pinned joints, buckling and sway. Karamba is optional.</p></div>
+        <div class="step poly"><span class="mono st-num">03 · CRITIQUE</span><p>The <b>results panel lists every member, support and load case</b>, with how hard it is working, how far it bends against its limit and whether it passes. The model reads the same numbers before it changes anything.</p></div>
+        <div class="step poly"><span class="mono st-num">04 · REGENERATE</span><p>If a section fails, it goes up a size and the frame is run again until the checks pass. You can follow <b>every step of the sizing</b>.</p></div>
       </div>
       <div class="p-text poly">
-        <p>Why it's different: most Rhino MCPs give the model one power, <em>run a script</em>, and generation stays blind. Almond is a semantic layer: real dimensions, memory of the scene, layout validation, and a structural check that needs no extra licence. First case study: the <b>ARCC Tower</b>, a cable-stayed office mast with spiral stair and guy cables, validated end to end through the bridge.</p>
-        <p class="mono small">RHINO 8 ⇄ TCP 5000 ⇄ PYTHON MCP · SCENE LEDGER · NATIVE FRAME SOLVER (EN 1990 / EN 1993-1-1) · STEEL CHECKED, OTHER MATERIALS INDICATIVE · A DESIGN-STAGE CHECK, NOT A CERTIFIED ONE</p>
+        <p>Most Rhino MCPs let the model run a script, and what comes out can look right without being buildable. I wanted the model to know the real size of things, remember what it has placed and find out whether the structure holds, without an extra licence. The first case study was the <b>ARCC Tower</b>, an office mast held by cables with a spiral stair, which I took through the whole process.</p>
+        <p class="mono small">RHINO 8 · PYTHON MCP · NATIVE FRAME SOLVER (EN 1990 / EN 1993-1-1) · STEEL CHECKED, OTHER MATERIALS INDICATIVE · FOR THE DESIGN STAGE, AN ENGINEER STILL HAS TO SIGN</p>
         <div class="p-links mono">
           <a href="https://github.com/liangjunglj-cpu/almond-mcp" target="_blank" rel="noopener">GITHUB ↗</a>
           <a href="https://pypi.org/project/almond-mcp/" target="_blank" rel="noopener">PYPI ↗</a>
@@ -114,14 +114,20 @@
       </div>
       <div class="p-gallery three-wide">
         <figure class="poly-frame span2"><video src="assets/latest/almond_08.mp4" poster="assets/latest/almond_08.jpg" controls muted loop playsinline preload="none"></video><figcaption class="mono">LATEST · 0.8.0 · 2026.11.21 · THE STABLE RELEASE: NATIVE SOLVER, OPENSEES CROSS-CHECKS, ENVIRONMENT (BETA), 144 MODELS</figcaption></figure>
-        <figure class="poly-frame span2"><video src="assets/latest/almond_daylight.mp4" poster="assets/latest/almond_daylight.jpg" controls muted loop playsinline preload="none"></video><figcaption class="mono">0.8 · ENVIRONMENT ENGINE · ATELIER 07 DAYLIGHT, 21 JUNE + 21 DECEMBER → ANNUAL sDA 81 % / 66 %</figcaption></figure>
-        <figure class="tilt poly-frame"><img width="1612" height="1216" src="assets/almond/arcc_tower.jpg" alt="ARCC Tower — cable-stayed office mast with spiral stair, generated and validated by Almond" loading="lazy"><figcaption class="mono">ARCC TOWER · THE VALIDATED BUILD</figcaption></figure>
+        <figure class="poly-frame span2"><video src="assets/latest/almond_daylight.mp4" poster="assets/latest/almond_daylight.jpg" controls muted loop playsinline preload="none"></video><figcaption class="mono">0.8 · ENVIRONMENT ENGINE · ATELIER 07 DAYLIGHT, 21 JUNE + 21 DECEMBER, ANNUAL sDA 81 % / 66 %</figcaption></figure>
+        <figure class="tilt poly-frame span2"><img width="2184" height="1200" src="assets/almond/market_frame.jpg" alt="The same timber frame failing at 32.8 mm and passing at 4.3 mm after resizing" loading="lazy"><figcaption class="mono">0.8 · THE SIZING LOOP · FROM 32.8 MM TO 4.3 MM AGAINST A 16 MM LIMIT · 46 % LESS GLULAM THAN DRAWN · INDICATIVE</figcaption></figure>
+        <figure class="tilt poly-frame"><img width="1080" height="1290" src="assets/almond/market_hall.jpg" alt="Axonometric of a timber market hall busy with people, carts and bicycles" loading="lazy"><figcaption class="mono">0.8 · TIMBER MARKET HALL · 10,005 PARTS · 90 PEOPLE PLACED BY CLAUDE</figcaption></figure>
+        <figure class="tilt poly-frame span2"><img width="1080" height="768" src="assets/almond/halle_tapponnier.jpg" alt="Section perspective through a curved roof hall with trees behind" loading="lazy"><figcaption class="mono">HALLE TAPPONNIER, ANNEMASSE · SECTION PERSPECTIVE</figcaption></figure>
+        <figure class="tilt poly-frame"><img width="1080" height="1205" src="assets/almond/market_sun.jpg" alt="Roofs and floors coloured by yearly sunlight" loading="lazy"><figcaption class="mono">0.8 · SUN ON THE ROOFS · ANNUAL RADIATION, BETA</figcaption></figure>
+        <figure class="tilt poly-frame span2"><img width="1308" height="760" src="assets/almond/market_joints.jpg" alt="Three bolted timber joints with orange steel plates" loading="lazy"><figcaption class="mono">STEEL SHOE · BEAM JOINT · VAULT RIB</figcaption></figure>
+        <figure class="tilt poly-frame"><img width="2000" height="1212" src="assets/almond/library_elevations.jpg" alt="Line elevations of eight library models on one ground line" loading="lazy"><figcaption class="mono">THE LIBRARY IN ELEVATION · ONE SCALE</figcaption></figure>
+        <figure class="tilt poly-frame"><img width="1612" height="1216" src="assets/almond/arcc_tower.jpg" alt="ARCC Tower, cable-stayed office mast with spiral stair, generated and validated by Almond" loading="lazy"><figcaption class="mono">ARCC TOWER · THE VALIDATED BUILD</figcaption></figure>
         <figure class="poly-frame span2"><video src="assets/video/doc_tg2.mp4" controls muted loop playsinline preload="metadata"></video><figcaption class="mono">FULL DEMO · ALMOND IN SESSION</figcaption></figure>
         <figure class="tilt poly-frame span2"><img width="2200" height="1370" src="assets/almond/arcc_validation.jpg" alt="Rhino command line showing RhinoAlmondBridge Karamba validation pass over the roof truss" loading="lazy"><figcaption class="mono">THE LOOP, LIVE · "VALIDATION PASS: ALL STRUCTURAL CHECKS OK · DEFLECTION 0.0MM (LIMIT 48.0MM)"</figcaption></figure>
         <figure class="tilt poly-frame"><img width="1636" height="1075" src="assets/almond/arcc_truss_analysis.jpg" alt="Roof truss in technical display with structural analysis wireframe overlay" loading="lazy"><figcaption class="mono">ROOF TRUSS · ANALYSIS OVERLAY</figcaption></figure>
         <figure class="tilt poly-frame"><img width="2200" height="1358" src="assets/almond/arcc_rhino_full.jpg" alt="Full ARCC Tower in Rhino with the AlmondBridge running on TCP 5000" loading="lazy"><figcaption class="mono">IN SESSION · BRIDGE ON TCP 5000 · 16 LAYERS</figcaption></figure>
-        <figure class="tilt poly-frame span2"><img width="1600" height="779" src="assets/almond/ns_results_panel.jpg" alt="Almond Results panel docked beside a furnished loft in Rhino, frame members coloured by utilisation, verdict Fail at 25.9 mm deflection" loading="lazy"><figcaption class="mono">0.7 · THE RESULTS PANEL · A FAIL IT WILL NOT HIDE: 25.9 MM AGAINST A 24.8 MM LIMIT</figcaption></figure>
-        <figure class="tilt poly-frame"><img width="1600" height="1091" src="assets/almond/ns_iteration.jpg" alt="Four runs of the same frame with increasing tube sections, from fail to pass" loading="lazy"><figcaption class="mono">THE SIZING LOOP · FOUR SECTIONS, FAIL → PASS</figcaption></figure>
+        <figure class="tilt poly-frame span2"><img width="1600" height="779" src="assets/almond/ns_results_panel.jpg" alt="Almond Results panel docked beside a furnished loft in Rhino, frame members coloured by utilisation, verdict Fail at 25.9 mm deflection" loading="lazy"><figcaption class="mono">0.7 · THE RESULTS PANEL · A FAILED CHECK, 25.9 MM AGAINST A 24.8 MM LIMIT</figcaption></figure>
+        <figure class="tilt poly-frame"><img width="1600" height="1091" src="assets/almond/ns_iteration.jpg" alt="Four runs of the same frame with increasing tube sections, from fail to pass" loading="lazy"><figcaption class="mono">THE SIZING LOOP · FOUR SECTIONS, FROM FAIL TO PASS</figcaption></figure>
         <figure class="tilt poly-frame"><img width="1600" height="583" src="assets/almond/ns_native_vs_karamba.jpg" alt="Same frame solved by Karamba3D and by Almond's native solver side by side" loading="lazy"><figcaption class="mono">SAME FRAME, SAME LOADS · KARAMBA3D VS ALMOND NATIVE</figcaption></figure>
         <figure class="tilt poly-frame"><img width="1600" height="647" src="assets/almond/ns_stability.jpg" alt="Buckling check: one frame stable, one sway-sensitive" loading="lazy"><figcaption class="mono">STABILITY · STABLE VS SWAY-SENSITIVE</figcaption></figure>
         <figure class="tilt poly-frame"><img width="1600" height="937" src="assets/almond/ns_load_combinations.jpg" alt="Load combination table with pass and fail rows per section size" loading="lazy"><figcaption class="mono">EUROCODE LOAD COMBINATIONS · ROW BY ROW</figcaption></figure>
@@ -134,7 +140,7 @@
     <div class="p-head">
       <span class="p-num mono">T.03</span>
       <h3>CHESTNUT</h3>
-      <div class="p-tags mono"><span>SHARP-UROP</span><span>AI → VR</span><span>GAUSSIAN SPLATS</span></div>
+      <div class="p-tags mono"><span>SHARP-UROP</span><span>VR</span><span>GAUSSIAN SPLATS</span></div>
     </div>
     <div class="p-body">
       <div class="splat-section" id="splat-section">
@@ -147,26 +153,26 @@
               <span id="splat-angle">θ 000°</span>
             </div>
             <div class="chestnut-prompts mono" id="chestnut-prompts">
-              <span class="cp-label">// THIS IS NOT A SIMULATION — A REAL GENERATED WORLD · SCROLL TO ORBIT</span>
+              <span class="cp-label">A REAL GENERATED WORLD · SCROLL TO ORBIT</span>
               <span class="cp-line" id="cp-line">iceland basalt formation with ice</span>
             </div>
           </div>
         </div>
       </div>
       <div class="steps" data-steps>
-        <div class="step poly"><span class="mono st-num">01 · PROMPT → WORLD</span><p>A sentence goes to <b>World Labs Marble</b>; an explorable Gaussian-splat world comes back — half a million gaussians per world, cached locally as SPZ.</p></div>
-        <div class="step poly"><span class="mono st-num">02 · COLLIDE</span><p>Each world gets a <b>collider mesh</b>, GLB props and physics, so the space isn't a picture — it has floors you stand on and walls that stop you.</p></div>
-        <div class="step poly"><span class="mono st-num">03 · INHABIT</span><p>Walk it on desktop or in <b>WebXR on Quest 3</b>, alone or in shared Socket.IO sessions. Paired with Almond, the workflow closes: reason the geometry, then walk inside it.</p></div>
-        <div class="step poly"><span class="mono st-num">04 · EVALUATE</span><p>A built-in <b>rubric captures spatial coherence, legibility, atmosphere and tectonic failure</b> per world — the platform is both the instrument and the output of the UROP.</p></div>
+        <div class="step poly"><span class="mono st-num">01 · WRITE</span><p>You write a sentence and <b>World Labs Marble</b> turns it into a world you can explore, a Gaussian splat of about half a million points that is stored locally.</p></div>
+        <div class="step poly"><span class="mono st-num">02 · COLLIDE</span><p>Each world gets a <b>collision mesh</b>, objects and physics, so there is a floor to stand on and there are walls that stop you.</p></div>
+        <div class="step poly"><span class="mono st-num">03 · INHABIT</span><p>You can walk through it on a computer or in <b>a Quest 3 headset</b>, alone or with other people in the same session.</p></div>
+        <div class="step poly"><span class="mono st-num">04 · EVALUATE</span><p>A <b>rubric records how well each world holds together</b>, how legible it is, its atmosphere and where the construction stops making sense.</p></div>
       </div>
       <div class="p-text poly">
-        <p>Why it's different: AI-to-VR demos show you a scene; Chestnut is a <em>research instrument</em> that logs how AI worlds fail — hallucinated geometry, scale inconsistency, tectonic nonsense — building the failure taxonomy for AI as an architectural medium.</p>
-        <p class="mono small">MARBLE API → SPZ → COLLIDER → WEBXR · rubric per world · UROP w/ PROF POON KING WANG</p>
+        <p>Chestnut is my undergraduate research project. Generated worlds look convincing from one viewpoint, so I record what goes wrong once you walk through them, when geometry has been made up, scales don’t match or a structure makes no sense. The aim is a <em>catalogue of these failures</em> for architects who want to work with AI.</p>
+        <p class="mono small">MARBLE API · SPZ · COLLIDER · WEBXR · UROP WITH PROF POON KING WANG</p>
       </div>
       <div class="p-gallery three-wide">
         <figure class="poly-frame span2"><video src="assets/video/doc_tg1.mp4" controls muted loop playsinline preload="metadata"></video><figcaption class="mono">FULL FILM · ALMOND × CHESTNUT · THE COMBINED WORKFLOW</figcaption></figure>
         <figure class="tilt poly-frame"><img width="640" height="1138" src="assets/art/art_almond_chestnut.jpg" alt="Almond and Chestnut combined workflow" loading="lazy"><figcaption class="mono">ALMOND × CHESTNUT · ONE WORKFLOW</figcaption></figure>
-        <figure class="tilt poly-frame"><img width="1903" height="979" src="assets/chestnut_app.jpg" alt="The Chestnut app — collider debug wireframe over a generated splat world" loading="lazy"><figcaption class="mono">THE APP · COLLIDER DEBUG OVER A LIVE WORLD</figcaption></figure>
+        <figure class="tilt poly-frame"><img width="1903" height="979" src="assets/chestnut_app.jpg" alt="The Chestnut app, collider debug wireframe over a generated splat world" loading="lazy"><figcaption class="mono">THE APP · COLLIDER DEBUG OVER A LIVE WORLD</figcaption></figure>
         <figure class="tilt poly-frame"><img width="640" height="480" src="assets/art/art_fable_rules.jpg" alt="Rule-based architecture experiments with Fable" loading="lazy"><figcaption class="mono">RULE-BASED EXPERIMENTS · FABLE</figcaption></figure>
       </div>
 
@@ -174,13 +180,13 @@
         <div class="pr-head">
           <span class="p-num mono">T.03b · RESEARCH · 2026.10</span>
           <h4>TRAINING AN IMAGE MODEL FROM SCRATCH</h4>
-          <div class="p-tags mono"><span>TEXT → FLOOR PLAN</span><span>10.7M PARAMETERS</span><span>ONE LAPTOP GPU</span></div>
+          <div class="p-tags mono"><span>FLOOR PLANS FROM TEXT</span><span>10.7M PARAMETERS</span><span>ONE LAPTOP GPU</span></div>
         </div>
         <div class="pr-body">
           <div class="p-text poly">
-            <p>Chestnut's newest branch asks what it takes to <em>own</em> an image model rather than rent one. A small text-to-image model, trained from nothing on an 8&nbsp;GB laptop GPU, learns to draw floor plans from captions like "4 rooms, L shaped, entrance east".</p>
-            <p>The point is not a product; it is a <b>lab you can measure</b>. The training plans are generated by code, so every caption is exactly true, and a scorer reads each output back: is it a closed building, how many rooms, does the outline match? A three-minute run answers a question before any paid GPU time is spent.</p>
-            <p><b>What the numbers say so far.</b> Words alone plateau: exact room count sits near 30% whatever the training trick. Handing the model a <b>footprint outline</b> is the one lever that moves it. And one honest negative: that gain does not yet carry to captions the model has never seen.</p>
+            <p>I wanted to know what it takes to have an image model of my own. This one is small and I trained it from scratch on a laptop with an 8&nbsp;GB GPU. It draws floor plans from captions like “4 rooms, L shaped, entrance east”.</p>
+            <p>The training plans are generated by code, so every caption is exactly right and each output can be marked automatically. The scorer checks whether the building is closed, how many rooms it has and whether the outline matches. A run takes three minutes, which lets me <b>test an idea before paying for a bigger GPU</b>.</p>
+            <p><b>Results so far.</b> With words alone the model gets the exact number of rooms right about 30% of the time, whatever I change in the training. Giving it a <b>footprint outline</b> is the only thing that has helped, and that improvement has not yet carried over to captions it has never seen.</p>
             <div class="table-scroll">
               <table class="res-table mono">
                 <thead><tr><th>400 PLANS EACH</th><th>VALID</th><th>ROOMS EXACT</th><th>OUTLINE</th><th>FIT (IoU)</th><th>UNSEEN</th></tr></thead>
@@ -199,7 +205,7 @@
                 <div><canvas class="np-guess" width="256" height="256" role="img" aria-label="The model's running guess of the finished plan"></canvas><p class="np-lab mono">ITS RUNNING GUESS OF THE PLAN</p></div>
               </div>
               <div class="np-ctl mono"><button type="button" class="np-toggle mono">❚❚ PAUSE</button><span class="np-step">STEP 7 / 7</span><span class="np-dots" aria-hidden="true"></span></div>
-              <figcaption class="mono">ONE GENERATION · "TWO ROOMS, RECTANGULAR" · NOISE → PLAN IN SEVEN STEPS</figcaption>
+              <figcaption class="mono">ONE GENERATION · "TWO ROOMS, RECTANGULAR" · FROM NOISE TO PLAN IN SEVEN STEPS</figcaption>
             </figure>
             <figure class="poly-frame pixel"><img width="1024" height="384" src="assets/chestnut/plan_grid_footprint.png" alt="Three rows: footprint outlines given to the model, the true plans, and the plans the model drew" loading="lazy"><figcaption class="mono">TOP: THE FOOTPRINT GIVEN · MIDDLE: A TRUE PLAN · BOTTOM: WHAT THE MODEL DREW</figcaption></figure>
             <figure class="poly-frame pixel crop-top"><img width="1376" height="2492" src="assets/chestnut/plan_samples.png" alt="Ablation sheet: every training run drawing the same six captions, each output labelled with the room count the scorer read" loading="lazy"><figcaption class="mono">THE ABLATION SHEET · EVERY RUN DRAWS THE SAME SIX CAPTIONS · CLICK FOR ALL TWELVE ROWS</figcaption></figure>
@@ -219,11 +225,11 @@
     <div class="p-body">
       <figure class="p-hero tilt poly-frame">
         <img width="2200" height="1271" src="assets/unreal/ue_voxel_day.jpg" alt="White voxel structures with thin scaffold frames in daylight, rendered in Unreal Engine" loading="lazy">
-        <figcaption class="mono">UE5 · THE VOXEL SCAFFOLD, INHABITED AND LIT</figcaption>
+        <figcaption class="mono">UE5 · INSIDE THE VOXEL SCAFFOLD</figcaption>
       </figure>
       <div class="p-text poly">
-        <p>The newest branch of the workflow: driving <b>Unreal Engine 5</b> from the same MCP conversation — scene assembly, lighting and cameras — so the structures the other nuts reason about can be <em>walked, lit and filmed</em> at full atmospheric quality. The amber-and-ink interiors here are the voxel scaffold worlds carried straight through the pipeline.</p>
-        <p class="mono small">RHINO / SPLAT → UE5 SCENE → LIGHT → SEQUENCE · same loop, cinematic end</p>
+        <p>I can also run <b>Unreal Engine 5</b> from the same conversation, to put a scene together, light it and place the cameras. That lets me walk through and film what the other tools produce. The amber interiors here are the voxel scaffold worlds from that process.</p>
+        <p class="mono small">FROM RHINO OR A SPLAT TO A LIT AND FILMED SCENE IN UE5</p>
       </div>
       <div class="p-gallery three-wide">
         <figure class="tilt poly-frame"><img width="2200" height="1271" src="assets/unreal/ue_amber_corridor.jpg" alt="Amber corridor with a bright window at its end" loading="lazy"><figcaption class="mono">UE5 · THE AMBER CORRIDOR</figcaption></figure>
@@ -249,19 +255,19 @@
         <div class="sim-hud mono"><span id="sim-ginkgo-phase">// LIVE SOLVER · CLICK TO RESEED</span></div>
       </div>
       <div class="steps" data-steps>
-        <div class="step poly"><span class="mono st-num">01 · COMPILE</span><p>One JSON intent — spaces, adjacencies, mechanics, objectives, endings — compiles into a versioned <b>GameManifest</b>. Ambiguity fails closed at the compiler, before an editor is ever touched.</p></div>
-        <div class="step poly"><span class="mono st-num">02 · SOLVE</span><p>An explicit <b>layout solver</b> arranges zones and routes; a spatial analyzer scores adjacency, privacy gradient and path continuity, and weak scores return as <b>structured revision hints</b> that re-drive the solve. Seeded — same seed, same building, every time.</p></div>
-        <div class="step poly"><span class="mono st-num">03 · REALIZE</span><p>The manifest becomes a deterministic <b>Unreal 5.8 plan</b> — geometry, materials, lighting rigs, atmosphere grades, CineCameras, PCG, navmesh — executed over MCP in <b>idempotent, resumable phases</b> with content-addressed receipts.</p></div>
-        <div class="step poly"><span class="mono st-num">04 · VERIFY</span><p>Nothing is trusted. <b>Traversal walks the building</b>, portal clearance is measured, viewports are captured, and every mutation must return evidence before its phase is accepted. The demo game plays start → ending.</p></div>
+        <div class="step poly"><span class="mono st-num">01 · COMPILE</span><p>You write down the spaces, what connects to what, the rules and the ending, and Ginkgo turns it into one <b>game manifest</b>. If something is ambiguous it stops there, before Unreal is opened.</p></div>
+        <div class="step poly"><span class="mono st-num">02 · SOLVE</span><p>A <b>layout solver</b> arranges the zones and routes and scores them on adjacency, privacy and path. A weak score goes back as a hint and the layout is solved again. The same seed always gives the same building.</p></div>
+        <div class="step poly"><span class="mono st-num">03 · REALIZE</span><p>The manifest becomes a <b>plan for Unreal 5.8</b> with the geometry, materials, lighting, cameras and navigation. It runs in phases, so it can be stopped and picked up again.</p></div>
+        <div class="step poly"><span class="mono st-num">04 · VERIFY</span><p>Ginkgo <b>walks through the finished building</b>, measures the openings and captures the views, and a phase is only accepted once it has returned that evidence. The demo game can be played from start to ending.</p></div>
       </div>
       <div class="p-text poly">
-        <p>Why it's different: most "AI makes a game" demos vibe-code Blueprints and hope. Ginkgo is a <em>compiler</em> — design intent is validated before the editor moves, every actor is ownership-tagged and reconciled, and each world carries a seeded <b>style card</b> (terrain archetype, palette, daylight, atmosphere) so consecutive seeds are <em>measurably</em> distinct places. Newest wing: outdoor <b>world generation</b> — seeded terrain synthesis with layout-driven terraforming, proven live across three endorsed rounds in UE 5.8 — and now a library of <b>six complete settlements</b>, each compiled from a typology through Rhino into Unreal with its own terrain, kit of parts, textures and lighting. Both sets are below. Newest of all: <b>agent-built films</b> — a single phone photo, such as the Fischbrunnen on Freiburg's Münsterplatz, rebuilt as a Blender scene by a team of agents that each own a domain and measure from a solved camera.</p>
-        <p class="mono small">INTENT → GAMEMANIFEST → SOLVER → UE 5.8 MCP → EVIDENCE · SEEDED STYLE CARDS · THE LEFT PANEL IS THE REAL SOLVER LOOP, RESEEDED LIVE</p>
+        <p>Many demos of AI making a game let the model write Blueprints directly and hope that it works. I built Ginkgo like a compiler, so the design is checked before the editor is touched. Every world also gets a <b>style card</b> with its terrain, colours, daylight and atmosphere, which keeps one seed from looking like the next. It now makes outdoor terrain as well, and there is a library of <b>six settlements</b> taken from Rhino into Unreal, each with its own ground, parts and light. The latest tests start from <b>photos</b>. A team of agents rebuilt Münsterplatz in Freiburg as a Blender scene from one phone photo, and my first studio in Lausanne came from my own photos.</p>
+        <p class="mono small">THE PANEL ON THE LEFT RUNS THE REAL SOLVER WITH A NEW SEED EACH TIME</p>
       </div>
       <div class="gk-play walk-frame poly-frame">
         <div id="gk-stage">
           <div class="walk-overlay" id="gk-overlay">
-            <p class="mono">SHOWCASE_ATRIUM · SOLVED BY THE REAL GINKGO COMPILER (SEED 0 · SPATIAL 0.8153) · THE ZONES, ROUTE, RULES AND ENDING BELOW WERE NOT HAND-MODELLED</p>
+            <p class="mono">SHOWCASE_ATRIUM · SEED 0 · SPATIAL SCORE 0.8153 · THE ZONES, ROUTE, RULES AND ENDING BELOW COME FROM THE GINKGO COMPILER</p>
             <button class="walk-start mono" id="gk-start">PLAY THE COMPILED WORLD</button>
             <p class="mono wo-hint">WASD MOVE · MOUSE LOOK · SPACE JUMP · ESC SURFACES<br>FIND THE TOKEN IN THE ALCOVE · UNSEAL THE ARCHIVE</p>
           </div>
@@ -285,8 +291,13 @@
       </div>
       <div class="p-gallery three-wide">
         <figure class="poly-frame"><video src="assets/latest/ginkgo_freiburg_orbit.mp4" poster="assets/latest/ginkgo_freiburg_orbit.jpg" controls muted loop playsinline preload="none"></video><figcaption class="mono">LATEST · 2026.11.16 · FREIBURG, REBUILT BY AGENTS · A PHONE PHOTO OF MÜNSTERPLATZ AS A BLENDER SCENE, EACH AGENT'S TIMELINE BELOW</figcaption></figure>
+        <figure class="tilt poly-frame"><img width="1280" height="960" src="assets/ginkgo/station_aerial.jpg" alt="White pump station with two spillways on a basalt cliff" loading="lazy"><figcaption class="mono">SCENES IN CODE · CLIFFSIDE PUMP STATION</figcaption></figure>
+        <figure class="tilt poly-frame"><img width="1280" height="960" src="assets/ginkgo/station_spillways.jpg" alt="Two concrete spillways streaked with algae entering the sea" loading="lazy"><figcaption class="mono">PUMP STATION · THE SPILLWAYS</figcaption></figure>
+        <figure class="tilt poly-frame"><img width="1280" height="960" src="assets/ginkgo/junction_aerial.jpg" alt="Model of a city crossing with a red taxi loop" loading="lazy"><figcaption class="mono">SCENES IN CODE · CITY JUNCTION</figcaption></figure>
+        <figure class="tilt poly-frame"><img width="1280" height="960" src="assets/ginkgo/shop_corner.jpg" alt="Corner shop clad in small mint tiles with a striped awning" loading="lazy"><figcaption class="mono">MINT TILE CORNER SHOP · ABOUT 2,000 TILES</figcaption></figure>
+        <figure class="tilt poly-frame"><img width="720" height="405" src="assets/ginkgo/lausanne_room.jpg" alt="Sunlit studio with a plant shelf beside a balcony door" loading="lazy"><figcaption class="mono">LAUSANNE STUDIO · REBUILT FROM PHOTOS</figcaption></figure>
         <figure class="tilt poly-frame"><img width="1400" height="860" src="assets/ginkgo/world_highlands.jpg" alt="Ginkgo-generated seeded highlands world at dusk in Unreal Engine, zone markers standing on solved terrain pads" loading="lazy"><figcaption class="mono">WORLD LAB · SEEDED HIGHLANDS AT DUSK · MARKERS ON SOLVED PADS</figcaption></figure>
-        <figure class="tilt poly-frame"><img width="1400" height="860" src="assets/ginkgo/world_caldera.jpg" alt="Ginkgo-generated caldera world at noon in Unreal Engine — same compiler, different seed" loading="lazy"><figcaption class="mono">WORLD LAB · SAME COMPILER, NEW SEED · CALDERA AT NOON</figcaption></figure>
+        <figure class="tilt poly-frame"><img width="1400" height="860" src="assets/ginkgo/world_caldera.jpg" alt="Ginkgo-generated caldera world at noon in Unreal Engine, same compiler, different seed" loading="lazy"><figcaption class="mono">WORLD LAB · SAME COMPILER, NEW SEED · CALDERA AT NOON</figcaption></figure>
         <figure class="tilt poly-frame"><img width="1400" height="860" src="assets/ginkgo/world_ruin.jpg" alt="Ginkgo-generated dune world at dusk with a route graded toward a ruin marker" loading="lazy"><figcaption class="mono">WORLD LAB · ROUTE-GRADED DUNES · THE RUIN APPROACH</figcaption></figure>
         <figure class="tilt poly-frame"><img width="718" height="404" src="assets/ginkgo/w1_salt_courtyard.jpg" alt="Street in a generated courtyard settlement of lime-plastered blocks on sand" loading="lazy"><figcaption class="mono">WORLD LIBRARY · W1 SALT COURTYARD MAT</figcaption></figure>
         <figure class="tilt poly-frame"><img width="1294" height="660" src="assets/ginkgo/w2_cliff_terrace.jpg" alt="Long terraced building stepping along a cliff at sunset" loading="lazy"><figcaption class="mono">W2 CLIFF TERRACE · DUSK</figcaption></figure>
@@ -308,24 +319,24 @@
     <div class="p-body">
       <div class="p-hero sim-stage poly-frame">
         <canvas id="sim-betelnut"></canvas>
-        <div class="sim-hud mono"><span id="sim-betelnut-phase">// SIMULATION · GEOJSON → SEMANTIC SYNTHESIS</span></div>
+        <div class="sim-hud mono"><span id="sim-betelnut-phase">SIMULATION · GEOJSON TO MAP</span></div>
       </div>
       <div class="steps" data-steps>
-        <div class="step poly"><span class="mono st-num">01 · LOAD</span><p>Drop in <b>GeoJSON</b> — parcels, roads, coastlines. The map is the interface; there is no ribbon of five hundred GIS buttons.</p></div>
-        <div class="step poly"><span class="mono st-num">02 · ASK</span><p>A <b>semantic layer</b> reads the data's meaning, so you ask in design terms — "what falls within 200 m of the shoreline?" — not in SQL.</p></div>
-        <div class="step poly"><span class="mono st-num">03 · SYNTHESIZE</span><p><b>QGIS-like operations in the browser</b> — buffers, overlays, spatial joins — plus <b>traffic analysis on custom input models</b>, currently in development.</p></div>
-        <div class="step poly"><span class="mono st-num">04 · DECIDE</span><p>Results render as planning evidence — built for <b>architects and planners</b>, not GIS specialists, with environmental simulation on the roadmap.</p></div>
+        <div class="step poly"><span class="mono st-num">01 · LOAD</span><p>You drop in <b>GeoJSON</b> files for parcels, roads or coastlines and work directly on the map.</p></div>
+        <div class="step poly"><span class="mono st-num">02 · ASK</span><p>A <b>semantic layer</b> reads what the data means, so you can ask “what falls within 200 m of the shoreline?” in those words.</p></div>
+        <div class="step poly"><span class="mono st-num">03 · SYNTHESIZE</span><p>Buffers, overlays and spatial joins run <b>in the browser</b>. Traffic analysis on your own input models is in development.</p></div>
+        <div class="step poly"><span class="mono st-num">04 · DECIDE</span><p>The result is a map that <b>architects and planners</b> can use as evidence. Environmental simulation is planned.</p></div>
       </div>
       <div class="p-text poly">
-        <p>Why it's different: geospatial analysis normally lives in expert desktop software. Betelnut moves the essential synthesis into a map-first browser app where the semantic layer does the GIS translation for you.</p>
-        <p class="mono small">GEOJSON → SEMANTIC LAYER → BUFFER / OVERLAY / JOIN → EVIDENCE</p>
+        <p>Geospatial analysis normally needs expert desktop software, which keeps it away from many architects. Betelnut puts the parts they need into a map in the browser and translates their question into GIS for them.</p>
+        <p class="mono small">GEOJSON · SEMANTIC LAYER · BUFFER, OVERLAY AND JOIN</p>
         <div class="p-links mono">
           <a href="https://betelnut-mvp.vercel.app/" target="_blank" rel="noopener">OPEN THE MVP ↗</a>
         </div>
       </div>
       <div class="p-gallery three-wide">
-        <figure class="tilt poly-frame span2"><img width="1914" height="938" src="assets/betelnut_app.jpg" alt="Betelnut app — choropleth of nearest distance to MRT station exits across Singapore subzones" loading="lazy"><figcaption class="mono">THE APP · NEAREST-MRT-DISTANCE SYNTHESIS · SINGAPORE SUBZONES · QUANTILE 5</figcaption></figure>
-        <figure class="tilt poly-frame"><img width="640" height="335" src="assets/art/art_betelnut.jpg" alt="Betelnut — semantic layer processing geojson for QGIS-like synthesis" loading="lazy"><figcaption class="mono">SEMANTIC GEOJSON LAYER · DEV LOG</figcaption></figure>
+        <figure class="tilt poly-frame span2"><img width="1914" height="938" src="assets/betelnut_app.jpg" alt="Betelnut app, choropleth of nearest distance to MRT station exits across Singapore subzones" loading="lazy"><figcaption class="mono">THE APP · NEAREST-MRT-DISTANCE SYNTHESIS · SINGAPORE SUBZONES · QUANTILE 5</figcaption></figure>
+        <figure class="tilt poly-frame"><img width="640" height="335" src="assets/art/art_betelnut.jpg" alt="Betelnut, semantic layer processing geojson for QGIS-like synthesis" loading="lazy"><figcaption class="mono">SEMANTIC GEOJSON LAYER · DEV LOG</figcaption></figure>
       </div>
     </div>
   </article>
@@ -340,17 +351,17 @@
     <div class="p-body">
       <figure class="p-hero poly-frame">
         <video src="assets/latest/kern_promo.mp4" poster="assets/latest/kern_promo.jpg" controls muted loop playsinline preload="none"></video>
-        <figcaption class="mono">LATEST · 2026.11.10 · THE PROMO CUT · PLAY → EDIT → STRUCTURE → EVACUATION</figcaption>
+        <figcaption class="mono">LATEST · 2026.11.10 · FROM PLAY MODE TO THE EVACUATION CHECK</figcaption>
       </figure>
       <div class="steps" data-steps>
-        <div class="step poly"><span class="mono st-num">01 · ASK</span><p>A <b>command prompt that asks for one thing at a time</b>: what, from where, to where. Every pick can be typed — <b>4000,3000</b> for a point, <b>2500</b> for a height.</p></div>
-        <div class="step poly"><span class="mono st-num">02 · DRAW</span><p>Kern thinks like Rhino: <b>exact shapes you change directly</b>. Nothing is a wall or a window until you say so, and no rule works behind your back.</p></div>
-        <div class="step poly"><span class="mono st-num">03 · PLAY</span><p>A <b>play mode</b> grows streets, rivers, towers and courtyards from a kit of parts — the same model a student can then take into plan, offset and extrude.</p></div>
-        <div class="step poly"><span class="mono st-num">04 · CHECK</span><p>The model answers back: <b>diagram and material views</b>, a structural check with <b>member utilisation</b>, and an <b>evacuation run</b> that shows where people jam.</p></div>
+        <div class="step poly"><span class="mono st-num">01 · ASK</span><p>The <b>command prompt asks for one thing at a time</b>, first what, then from where and to where. You can also type it, <b>4000,3000</b> for a point or <b>2500</b> for a height.</p></div>
+        <div class="step poly"><span class="mono st-num">02 · DRAW</span><p>Kern works like Rhino, with <b>exact shapes that you change directly</b>. A shape only becomes a wall or a window when you say so.</p></div>
+        <div class="step poly"><span class="mono st-num">03 · PLAY</span><p>In <b>play mode</b> you grow streets, rivers, towers and courtyards from a kit of parts, and the same model can then be opened in plan, offset and extruded.</p></div>
+        <div class="step poly"><span class="mono st-num">04 · CHECK</span><p>There are <b>diagram and material views</b>, a structural check that shows <b>how hard each member works</b>, and an <b>evacuation run</b> that shows where people get stuck.</p></div>
       </div>
       <div class="p-text poly">
-        <p>Why it's different: professional modellers bury the basics under a thousand buttons. Kern keeps the NURBS and solid-modelling core, puts a calm, neo-Swiss interface with a little play in it on top, and lets the model check itself — so a first-year student and a practice can open the same file.</p>
-        <p class="mono small">ELECTRON + REACT + THREE.JS ⇄ JSON-RPC ⇄ PYTHON ENGINE ON OPENCASCADE · DOCUMENT + UNDO · ALMOND'S CC BY LIBRARY ON BOARD · PRIVATE BETA</p>
+        <p>Professional modellers have so many buttons that the basics are hard to find. I’m building Kern around the same kind of NURBS and solid modelling core, with a calmer interface and a bit of play in it, so that a first year student and a practice can open the same file.</p>
+        <p class="mono small">ELECTRON, REACT AND THREE.JS · PYTHON ENGINE ON OPENCASCADE · ALMOND’S CC BY LIBRARY INCLUDED · PRIVATE BETA</p>
       </div>
       <div class="p-gallery three-wide">
         <figure class="tilt poly-frame span2"><img width="1280" height="720" src="assets/latest/kern_s37.jpg" alt="Kern play mode: towers, a car park and a roof garden on a city block" loading="lazy"><figcaption class="mono">01 · PLAY · TOWERS, A CAR PARK, A GARDEN ON IT</figcaption></figure>
@@ -377,10 +388,10 @@
 
 <script defer src="https://cdn.jsdelivr.net/npm/three@0.150.0/build/three.min.js"></script>
 <script defer src="gaussian-splats-3d.js"></script>
-<script defer src="script.js?v=4"></script>
+<script defer src="script.js?v=5"></script>
 <script defer src="fx.js?v=1"></script>
 <script defer src="passport.js?v=3"></script>
-<script defer src="arcade.js?v=5"></script>
+<script defer src="arcade.js?v=6"></script>
 <script defer src="ginkgo-world.js?v=2"></script>
 </body>
 </html>

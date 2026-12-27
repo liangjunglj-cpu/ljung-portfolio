@@ -3,167 +3,308 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>LIANG JUNG — Architecture × AI × Art</title>
-<meta name="description" content="Portfolio of Chen Liang Jung — SUTD architecture student working across computational design, AI tooling and art. Walk the world: films, an arcade, an archive.">
+<title>Liang Jung | Portfolio 2026</title>
+<meta name="description" content="Portfolio of Chen Liang Jung, an architecture student at SUTD who designs buildings and writes software for Rhino and Unreal Engine.">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
-<meta name="theme-color" content="#f7f7f5">
+<meta name="theme-color" content="#f7fafc">
 <meta property="og:type" content="website">
-<meta property="og:title" content="LIANG JUNG — Architecture × AI × Art">
-<meta property="og:description" content="Portfolio of Chen Liang Jung — SUTD architecture student working across computational design, AI tooling and art.">
-<meta property="og:url" content="https://liangjunglj-cpu.github.io/ljung-portfolio/index.html">
-<meta property="og:image" content="https://liangjunglj-cpu.github.io/ljung-portfolio/assets/og/tools.jpg">
+<meta property="og:title" content="Liang Jung | Portfolio 2026">
+<meta property="og:description" content="Portfolio of Chen Liang Jung, an architecture student at SUTD who designs buildings and writes software for Rhino and Unreal Engine.">
+<meta property="og:url" content="https://liangjunglj-cpu.github.io/ljung-portfolio/">
+<meta property="og:image" content="https://liangjunglj-cpu.github.io/ljung-portfolio/assets/og/folio.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400..700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<script>
+/* The 3D world used to live at this address: send its old deep links to world.html */
+(function (dorothy) { if (/^#(s-(intro|latest|field|arcade|index|contact)|w-(almond|ginkgo|kern|y2k)|explore)$/.test(dorothy)) location.replace('world.html' + dorothy); })(location.hash);
+</script>
+<link rel="stylesheet" href="/folio/folio.css">
 </head>
 <body data-page="home">
-<a class="skip" href="archive.html">Skip the 3D world — open the plain archive page</a>
+<a class="skip" href="#work">Skip to the work</a>
 
-<canvas id="gl" aria-hidden="true"></canvas>
-<div class="grain" aria-hidden="true"></div>
+<!-- COVER -->
+<header class="debut haus" id="cover" data-tea="JUNG" data-look="/2026">
+  <nav class="marquee" aria-label="Main">
+    <span>Portfolio</span>
+    <span class="marquee-links"><a href="#cv">CV</a><a href="#work">Index</a><a href="#contact">Contact</a></span>
+    <a class="marquee-out" href="world.html">Walk the 3D world →</a>
+  </nav>
+  <!-- the Museum of Memories cube, out of focus and mostly under water, one room lit; the name is Inter Tight, outlined -->
+  <h1 class="debut-name"><svg viewBox="400 0 860 900" role="img" aria-label="Jung">
+    <defs>
+      <filter id="haze" filterUnits="userSpaceOnUse" x="300" y="0" width="1060" height="1000"><feGaussianBlur stdDeviation="60"/></filter>
+      <filter id="haze-near" filterUnits="userSpaceOnUse" x="300" y="0" width="1060" height="1000"><feGaussianBlur stdDeviation="22"/></filter>
+      <filter id="haze-lamp" filterUnits="userSpaceOnUse" x="300" y="0" width="1060" height="1000"><feGaussianBlur stdDeviation="12"/></filter>
+      <linearGradient id="water" gradientUnits="userSpaceOnUse" x1="0" y1="300" x2="0" y2="980"><stop stop-color="var(--bath)"/><stop offset="1" stop-color="var(--chiffon)"/></linearGradient>
+      <linearGradient id="deep" gradientUnits="userSpaceOnUse" x1="0" y1="250" x2="0" y2="740"><stop stop-color="#bfe6ff"/><stop offset=".16" stop-color="#6db8ff"/><stop offset=".5" stop-color="var(--castro)"/><stop offset="1" stop-color="var(--mascara)"/></linearGradient>
+    </defs>
+    <rect fill="url(#water)" x="-3000" y="303" width="7600" height="900"/>
+    <g class="aura">
+      <rect filter="url(#haze)" fill="var(--carnation)" x="590" y="250" width="480" height="490"/>
+      <rect filter="url(#haze-near)" fill="url(#deep)" x="600" y="256" width="460" height="460"/>
+      <rect class="lamp" filter="url(#haze-near)" fill="#ff7a2e" x="930" y="560" width="62" height="62"/><rect filter="url(#haze-lamp)" fill="var(--marigold)" x="938" y="568" width="46" height="46"/>
+      <g class="lipstick" transform="translate(660 650) scale(.027)"><path d="M240.7 9.8Q177.2 9.8 124.8 -12.9Q72.3 -35.6 41.5 -81.1Q10.7 -126.5 10.7 -193.4V-204.6H141.6V-193.4Q141.6 -164.1 154.1 -142.6Q166.5 -121.1 189 -109.9Q211.4 -98.6 240.7 -98.6Q272.5 -98.6 294.7 -111.8Q316.9 -125 328.4 -151.4Q339.8 -177.7 339.8 -215.8V-727.5H470.2V-215.8Q470.2 -145.5 442.1 -95Q414.1 -44.4 362.5 -17.3Q311 9.8 240.7 9.8Z"/><path d="M898 -229V-545.9H1026.4V0H901.9V-97.2H896Q877.5 -51.3 835.5 -22Q793.5 7.3 732 6.8Q678.2 6.8 637.5 -16.8Q596.7 -40.5 573.5 -86.7Q550.3 -132.8 550.3 -198.2V-545.9H678.7V-217.8Q678.7 -166.5 707.3 -135.7Q735.9 -105 782.2 -105.5Q810.6 -105.5 837.2 -119.1Q863.8 -132.8 880.9 -160.2Q898 -187.5 898 -229Z"/><path d="M1229.5 -319.3V0H1101.1V-545.9H1227.1V-452.6H1233.4Q1252 -498.5 1291.8 -525.6Q1331.6 -552.7 1393.1 -552.7Q1449.7 -552.7 1491.7 -528.8Q1533.7 -504.9 1556.9 -458.7Q1580.1 -412.6 1580.1 -347.2V0H1451.7V-327.1Q1451.7 -381.8 1423.4 -412.8Q1395.1 -443.8 1345.3 -443.8Q1311.6 -443.8 1285.4 -429.2Q1259.3 -414.6 1244.4 -387Q1229.5 -359.4 1229.5 -319.3Z"/><path d="M1891.2 215.8Q1787.2 215.8 1727.6 175.5Q1668 135.3 1650.9 78.1L1766.2 49.8Q1774 65.9 1789.1 81.8Q1804.3 97.7 1829.6 108.2Q1855 118.7 1893.6 118.7Q1948.3 118.7 1984.2 92Q2020.1 65.4 2020.1 5.4V-97.7H2012.8Q2003.5 -78.1 1984.4 -57.4Q1965.4 -36.6 1934.4 -22.2Q1903.4 -7.8 1856 -7.8Q1793.5 -7.8 1742.5 -37.6Q1691.5 -67.4 1661.4 -126.5Q1631.4 -185.5 1631.4 -274.4Q1631.4 -364.3 1661.4 -426.3Q1691.5 -488.3 1742.7 -520.5Q1794 -552.7 1857 -552.7Q1904.8 -552.7 1936.1 -536.6Q1967.3 -520.5 1985.9 -497.8Q2004.5 -475.1 2014.7 -455.6H2021.5V-545.9H2147V8.8Q2147 78.6 2113.8 124.5Q2080.6 170.4 2022.8 193.1Q1964.9 215.8 1891.2 215.8ZM1892.1 -108.9Q1953.7 -108.9 1987.1 -153.1Q2020.6 -197.3 2020.6 -275.4Q2020.6 -327.1 2005.9 -365.7Q1991.3 -404.3 1962.5 -425.8Q1933.7 -447.3 1892.1 -447.3Q1849.2 -447.3 1820.4 -424.8Q1791.6 -402.3 1777.2 -363.5Q1762.8 -324.7 1762.8 -275.4Q1762.8 -225.6 1777.4 -188Q1792.1 -150.4 1821.1 -129.6Q1850.2 -108.9 1892.1 -108.9Z"/></g>
+    </g>
+    <path class="tide" d="M-3000 303H4600"/>
+    <g fill="var(--ruby)"><g transform="translate(500 291)"><circle cy="-27" r="3.6"/><path d="M-4-22h8l2 12-3 1 1 21h-3L0-6l-2 18h-3l1-21-3-1Z"/></g><g transform="translate(1180 291)"><circle cy="-27" r="3.6"/><path d="M-4-22h8l2 12-3 1 1 21h-3L0-6l-2 18h-3l1-21-3-1Z"/></g></g>
+  </svg></h1>
+</header>
 
-<div class="loader" id="loader" aria-hidden="true">
-  <div class="ld-in">
-    <span class="ld-mark">LJ<i>_</i></span>
-    <span class="ld-txt">BUILDING THE MODEL</span>
-    <span class="ld-bar"><i id="ld-bar"></i></span>
-    <span class="ld-pct" id="ld-pct">0%</span>
+<main>
+<!-- CV + INDEX: the left side holds still while the index runs off the page -->
+<section class="cv haus" id="cv" data-tea="CV" data-look="01/01" aria-label="Profile and index of work">
+  <div class="cv-hold">
+    <div class="crown"><span>Portfolio</span><span class="crown-mid">Curriculum vitae</span></div>
+    <p class="call">You probably have a pile of these to open today. If you have a few minutes, this is</p>
+    <h2 class="call-who">Who I am</h2>
+    <p class="call-if">If you don’t,</p>
+    <h2 class="call-work"><a href="#work">Here is the work</a></h2>
+
+    <div class="tale tale-a">
+      <p>I’m Chen Liang Jung, an architecture student at the Singapore University of Technology and Design, graduating in 2028. I spent this autumn at EPFL in Lausanne with RIOT, a studio that looks at how buildings are financed and built, and who ends up carrying the risk.</p>
+    </div>
+    <div class="tale tale-b">
+      <p>I also write software. A language model can draw a building in Rhino without knowing how big a chair is or whether the roof will hold, and Almond is my attempt to fix that. Ginkgo builds places in Unreal Engine that I can then walk through.</p>
+      <p>I keep coming back to what I am still responsible for when a machine does part of the making. I wrote about it in <a href="dream-engine.html">The Dream Engine</a>, and several of the projects here started from it.</p>
+    </div>
+    <div class="tale tale-c">
+      <p>At Building 0 in SUTD I design the interior working space and look at how AI can help students and practices, mostly through VR, projection mapping and planning tools built on maps.</p>
+      <p>At the Lee Kuan Yew Centre for Innovative Cities I assist research on urban heat, which has meant household surveys, systematic reviews and illustration.</p>
+      <p>I post drawings and work in progress as <a href="https://www.instagram.com/ljungart/" target="_blank" rel="noopener">@ljungart</a>.</p>
+    </div>
+
+    <dl class="tally">
+      <div class="tally-head"><dt>18 <b>works and roles</b></dt></div>
+      <div><dt>9 <i>Released or complete</i></dt><dd>***</dd></div>
+      <div><dt>2 <i>In beta</i></dt><dd>**</dd></div>
+      <div><dt>5 <i>In progress</i></dt><dd>*</dd></div>
+      <div><dt>2 <i>Open studies</i></dt></div>
+      <div class="tally-head"><dt>1 <b>award</b></dt></div>
+      <div><dt>3rd <i>What The Hack 2024</i></dt></div>
+    </dl>
   </div>
-</div>
 
-<nav class="nav hud-nav" aria-label="Stations">
-  <a class="nav-logo" href="#s-intro">LJ<span class="blink">_</span></a>
-  <div class="nav-links">
-    <a href="#s-latest" data-n="01">latest</a>
-    <a href="#s-field" data-n="02">field</a>
-    <a href="#s-arcade" data-n="03">arcade</a>
-    <a href="#s-index" data-n="04">index</a>
-    <a href="#s-contact" data-n="05">contact</a>
-    <a href="#explore" data-n="06" class="nav-explore">explore</a>
+  <div class="cv-run" id="work" tabindex="-1">
+    <div class="crown crown-r"><span>Liangjung /2026</span></div>
+    <ol class="runway">
+      <li class="slay" style="--glow:var(--wilde)"><time>2026</time><a href="#hortus"><b>HORTUS</b><i>EPFL research on who pays for innovation</i></a><span class="stars" aria-label="Complete">***</span></li>
+      <li><time>2026</time><a href="tools.html#p-kern"><b>Kern</b><i>Desktop modeller for solids and NURBS</i></a><span class="stars" aria-label="In beta">**</span></li>
+      <li class="slay lip" style="--glow:var(--castro)"><time>2026</time><a href="#museum"><b>Museum of Memories</b><i>Core Studio 02, an archive in the Bering Strait</i></a><span class="stars" aria-label="Complete">***</span></li>
+      <li><time>2025</time><a href="tools.html#p-wasp"><b>wasp-mcp</b><i>Grasshopper definitions from a text prompt</i></a><span class="stars" aria-label="Released">***</span></li>
+      <li class="slay" style="--glow:var(--carnation)"><time>2026</time><a href="#almond"><b>Almond</b><i>Structural solver and model library for Rhino</i></a><span class="stars" aria-label="Released">***</span></li>
+      <li><time>2026</time><a href="tools.html#p-chestnut"><b>Chestnut</b><i>Undergraduate research on generated worlds in VR</i></a><span class="stars" aria-label="In progress">*</span></li>
+      <li class="slay" style="--glow:var(--ruby)"><time>2025</time><a href="#studio"><b>Core Studio 01</b><i>Four exercises, ending at MoMA Singapore</i></a><span class="stars" aria-label="Complete">***</span></li>
+      <li><time>2025</time><a href="tools.html#p-betelnut"><b>Betelnut</b><i>Planning tool for architects, built on a map</i></a><span class="stars" aria-label="In beta">**</span></li>
+      <li class="slay" style="--glow:var(--marigold)"><time>2026</time><a href="#ginkgo"><b>Ginkgo</b><i>Builds places in Unreal from a description</i></a><span class="stars" aria-label="In progress">*</span></li>
+      <li><time>2025</time><a href="archive.html#practice"><b>Building 0</b><i>Interior working space, SUTD</i></a><span class="stars" aria-label="In progress">*</span></li>
+      <li class="slay lip" style="--glow:var(--leather)"><time>2026</time><a href="#y2k"><b>Project Y2K</b><i>Action RPG in Unreal Engine 5.8</i></a><span class="stars" aria-label="In progress">*</span></li>
+      <li><time>2025</time><a href="studio1.html#p-ex2"><b>Yara Minga</b><i>A fish habitat carved into the seabed</i></a><span class="stars" aria-label="Complete">***</span></li>
+      <li><time>2026</time><a href="dream-engine.html"><b>The Dream Engine</b><i>Essay on drawing with AI</i></a><span class="stars" aria-label="Complete">***</span></li>
+      <li><time>2024</time><a href="archive.html#practice"><b>Urban heat</b><i>Research, LKY Centre for Innovative Cities</i></a><span class="stars" aria-label="In progress">*</span></li>
+      <li><time>2025</time><a href="studio1.html#p-ex3"><b>Scarlet Cloister</b><i>A house for an invented character</i></a><span class="stars" aria-label="Complete">***</span></li>
+      <li><time>2026</time><a href="tools.html#p-unreal"><b>Unreal-MCP</b><i>Unreal scenes set up through Claude</i></a></li>
+      <li><time>2025</time><a href="studio1.html#p-ex1"><b>Loopscape</b><i>A landscape made from one concrete band</i></a><span class="stars" aria-label="Complete">***</span></li>
+      <li><time>2024</time><a href="art.html"><b>Art and field notes</b><i>Watercolour, sketches and process film</i></a></li>
+    </ol>
   </div>
-  <div class="nav-meta">SGP · 1.3521°N 103.8198°E</div>
-</nav>
+</section>
 
-<div class="hud-station" aria-hidden="true">
-  <span class="hs-no" id="hs-no">00</span>
-  <span class="hs-name" id="hs-name">ENTRANCE</span>
-  <span class="hs-ch" id="hs-ch">CH 0+000</span>
-</div>
-<div class="hud-rail" aria-hidden="true"><i id="hud-rail"></i></div>
-<div class="hover-tag" id="hover-tag" aria-hidden="true"></div>
-
-<!-- play mode (docked at a machine) -->
-<div class="play" id="play" hidden>
-  <div class="play-head"><span class="pl-no" id="pl-no">M.01</span><span class="pl-title" id="pl-title">Capsule</span><button type="button" class="pl-exit" id="pl-exit">EXIT ✕</button></div>
-  <p class="pl-hint" id="pl-hint"></p>
-  <div class="pl-btns" id="pl-btns"></div>
-</div>
-
-<!-- free explore -->
-<div class="xp" id="xp" hidden>
-  <div class="play-head"><span class="pl-no">06</span><span class="pl-title">Free explore</span><button type="button" class="pl-exit" id="xp-exit">EXIT ✕</button></div>
-  <p class="pl-hint xp-desk">W A S D or arrows to walk · drag to look · shift to run · click a machine, drawer, film or easter egg · Esc to leave</p>
-  <p class="pl-hint xp-touch">Left thumb walks · right thumb looks · tap a machine, drawer, film or easter egg</p>
-</div>
-
-<!-- art viewer -->
-<div class="viewer" id="viewer" role="dialog" aria-modal="true" aria-label="Art and field notes" hidden>
-  <figure class="vw-in">
-    <div class="vw-top"><span id="vw-kind">FROM THE @LJUNGART FEED</span><span id="vw-no">01 / 20</span><button type="button" id="vw-x" aria-label="Close">CLOSE ✕</button></div>
-    <img id="vw-img" alt="">
-    <figcaption id="vw-cap"></figcaption>
-    <div class="vw-bot"><button type="button" id="vw-prev" aria-label="Previous">← PREV</button><a href="art.html">ART &amp; FIELD NOTES ROOM →</a><a href="https://www.instagram.com/ljungart/" target="_blank" rel="noopener">@LJUNGART ↗</a><button type="button" id="vw-next" aria-label="Next">NEXT →</button></div>
-  </figure>
-</div>
-
-<!-- prize ticket -->
-<aside class="ticket" id="ticket" aria-live="polite" hidden>
-  <div class="tk-top"><span>PRIZE TICKET</span><span id="tk-no">№ —</span><button type="button" class="tk-x" id="tk-x" aria-label="Close ticket">✕</button></div>
-  <div class="tk-body" id="tk-body"></div>
-  <div class="tk-foot"><span id="tk-count">0 / 12 collected</span><span class="tk-dots" id="tk-dots"></span></div>
-</aside>
-
-<!-- the chapters: scroll drives the camera; this text is also the whole page without WebGL -->
-<main id="chapters">
-
-  <section class="ch" id="s-intro" data-station="00" data-name="ENTRANCE" style="--h:170vh">
-    <div class="plac plac-intro">
-      <p class="pk">C.L.J — PORTFOLIO / WORLD V.2026.11</p>
-      <h1>Liang Jung<i>.</i></h1>
-      <p class="lede">Architecture student at <b>SUTD</b>, building tools where <b>AI</b>, <b>computation</b> and <b>architecture</b> have to answer to each other.</p>
-      <dl class="meta">
-        <div><dt>School</dt><dd>SUTD · B.Arch ’28</dd></div>
-        <div><dt>Practice</dt><dd>Rhino / GH · MCP tooling · splats · Unreal · geospatial</dd></div>
-        <div><dt>Now</dt><dd>Almond 0.8 stable · Ginkgo agent films · Kern beta · Y2K v072</dd></div>
-      </dl>
-      <p class="scroll-cue"><span></span>SCROLL TO WALK THE MODEL</p>
+<!-- 1 MUSEUM OF MEMORIES -->
+<article id="museum" class="lip" style="--glow:var(--castro)" aria-labelledby="h-museum">
+  <section class="haus lead lead-strut" data-tea="MOM ***" data-look="01/04" data-tab="museum">
+    <div class="crown"><span>Architecture</span><span class="crown-mid">Core Studio 02</span><span>Liangjung /2026</span></div>
+    <div class="lead-text">
+      <h2 class="sash" id="h-museum">Museum of Memories</h2>
+      <p class="under">An archive in the Bering Strait, 2026</p>
+      <p>Refreezing the Arctic sounds like restoration, but restoration needs a state to go back to, and people remember a thousand contradictory ones. The Museum of Memories takes those memories as its brief. Visitors leave them as 3D scans, the scans are grouped by how closely they resemble each other, and the walls thicken where many of them gather.</p>
+      <p>Every freeze season the groups are counted again and the rooms are rebuilt from the same rods, joints and panels, so the building is always growing in some places and melting in others.</p>
+      <dl class="facts"><div><dt>Status</dt><dd>Final review complete</dd></div><div><dt>Size</dt><dd>42 metre cube, 90% under water</dd></div><div><dt>Tools</dt><dd>Gaussian splats, UMAP, Unreal Engine 5</dd></div><div><dt>Site</dt><dd>65.7580°N 168.9525°W</dd></div></dl>
+      <a class="go" href="museum.html">Open the full project →</a>
+    </div>
+    <figure class="lead-pic"><img vite-ignore src="assets/mom/bare_section.webp" width="2600" height="1746" loading="lazy" alt="Section through the museum: white rooms cut open on tall orange stilts, blue freezing machines above, ice rising behind"><figcaption>Long section, with the rooms on stilts between two walls of ice</figcaption></figure>
+  </section>
+  <section class="haus plates plates-drift" data-tea="MOM ***" data-look="02/04" data-tab="museum" aria-label="Museum of Memories, plan and massing">
+    <div class="crown"><span>Museum of Memories</span><span class="crown-mid">Plan and massing</span><span>Liangjung /2026</span></div>
+    <figure><img vite-ignore src="assets/mom/bare_plan.webp" width="1588" height="1588" loading="lazy" alt="Plan of the museum seen from above, white rooms and corridors branching across blue ice"><figcaption>Plan of the museum on the ice</figcaption></figure>
+    <figure><img vite-ignore src="assets/mom/bare_altitude_a.webp" width="1200" height="1419" loading="lazy" alt="Block axonometric with blue volumes on top, orange volumes below and grey corridors on stilts"><figcaption>Massing, with the corridors on stilts</figcaption></figure>
+    <figure><img vite-ignore src="assets/mom/bare_altitude_b.webp" width="1100" height="1305" loading="lazy" alt="Block axonometric of stepped blue and orange volumes stacked by height"><figcaption>Volumes placed by altitude</figcaption></figure>
+  </section>
+  <section class="haus plates plates-vogue" data-tea="MOM ***" data-look="03/04" data-tab="museum" aria-label="Museum of Memories, level plans">
+    <div class="crown"><span>Museum of Memories</span><span class="crown-mid">Level plans at the same scale</span><span>Liangjung /2026</span></div>
+    <div class="ballroom">
+    <figure><img vite-ignore src="assets/mom/bare_level_base.webp" width="1200" height="776" loading="lazy" alt="Base level plan with two large rooms, orange seats around a table, and a stair"><figcaption>Base level</figcaption></figure>
+    <figure><img vite-ignore src="assets/mom/bare_level_mid.webp" width="1700" height="1703" loading="lazy" alt="Mid level plan with small rooms strung along corridors and blue freezing machines"><figcaption>Mid level</figcaption></figure>
+    <figure><img vite-ignore src="assets/mom/bare_level_top.webp" width="1700" height="1597" loading="lazy" alt="Top level plan with rows of blue freezing machines above the rooms"><figcaption>Top level</figcaption></figure>
     </div>
   </section>
+  <section class="haus plates plates-kiki" data-tea="MOM ***" data-look="04/04" data-tab="museum" aria-label="Museum of Memories, inside">
+    <div class="crown"><span>Museum of Memories</span><span class="crown-mid">Inside</span><span>Liangjung /2026</span></div>
+    <figure><span class="frame"><img vite-ignore src="assets/mom/ue_city.jpg" width="1920" height="1110" loading="lazy" alt="Underwater scaffold city lit in blue, with lit rooms stacked behind a lattice of rods"></span><figcaption>Under the ice, from the Unreal model</figcaption></figure>
+    <figure><span class="frame"><img vite-ignore src="assets/mom/ue_commons.jpg" width="1920" height="1110" loading="lazy" alt="Commons room with orange heater panels, tanks, crates and floor cushions"></span><figcaption>The commons, heated by the freezing machine</figcaption></figure>
+    <figure><span class="frame"><img vite-ignore src="assets/mom/ue_corridor.jpg" width="1920" height="1110" loading="lazy" alt="Corridor with orange rails and cool lamps, ice pushing through the frame"></span><figcaption>A corridor where the ice has come through</figcaption></figure>
+  </section>
+</article>
 
-  <section class="ch" id="s-latest" data-station="01" data-name="LATEST" style="--h:60vh">
-    <div class="plac plac-chap"><p class="pk">01 / LATEST</p><h2>Four works, in motion</h2><p>The newest film from each project, playing on the stands as you pass. Click a screen to open its room.</p></div>
+<!-- 2 ALMOND -->
+<article id="almond" style="--glow:var(--carnation)" aria-labelledby="h-almond">
+  <section class="haus lead flip" data-tea="ALM ***" data-look="01/03" data-tab="almond">
+    <div class="crown"><span>Software</span><span class="crown-mid">Computational design</span><span>Liangjung /2026</span></div>
+    <div class="lead-text">
+      <h2 class="sash" id="h-almond">Almond</h2>
+      <p class="under">Structural solver and model library for Rhino, 2025 to 2026</p>
+      <p>Language models have become good at drawing buildings in Rhino, but most of the tools behind them only run a script, and a convincing model can still fall over. I’m building Almond to catch that. It gives the model parts with real dimensions, remembers what is in the scene, and checks the structure with its own solver.</p>
+      <p>When a member fails, the model gets the numbers back and has to resize it. An engineer still has to sign the building. I’m now rebuilding the library, because the old meshes were too messy to turn into clean line drawings.</p>
+      <dl class="facts"><div><dt>Status</dt><dd>0.8.0 stable, 21 November 2026</dd></div><div><dt>Checks</dt><dd>EN 1990 and EN 1993-1-1, compared against OpenSees</dd></div><div><dt>Library</dt><dd>144 models</dd></div><div><dt>Next</dt><dd>0.9, with cleaner line drawings, live wind and laser cut parts</dd></div></dl>
+      <a class="go" href="tools.html#p-almond">Open the full project →</a>
+    </div>
+    <figure class="lead-pic draw"><img vite-ignore src="assets/almond/market_hall.jpg" width="1080" height="1290" loading="lazy" alt="Axonometric drawing of a timber market hall with vaulted roofs, busy with people, carts and bicycles"><figcaption>Timber market hall, 10,005 parts, with the crowd placed by Claude</figcaption></figure>
   </section>
-  <section class="ch work" id="w-almond" data-station="01" data-name="LATEST — ALMOND" style="--h:120vh">
-    <div class="plac"><p class="pk">W.01 · TOOL · 0.8.0 · 2026.11.21</p><h3>Almond 0.8</h3>
-      <p>The stable release. A native structural solver that judges every member on its own span, gridshells cross-checked against OpenSees, a daylight-and-comfort engine (beta), and a model library grown from 84 to 144.</p>
-      <dl class="meta"><div><dt>Stable</dt><dd>structure · EN 1993-1-1 · library</dd></div><div><dt>Beta</dt><dd>climate · daylight · thermal · comfort</dd></div></dl>
-      <a class="go" href="tools.html#p-almond">Open the documentation →</a></div>
+  <section class="haus plates plates-alm" data-tea="ALM ***" data-look="02/03" data-tab="almond" aria-label="Almond, images">
+    <div class="crown"><span>Almond</span><span class="crown-mid">Market hall</span><span>Liangjung /2026</span></div>
+    <figure><img vite-ignore src="assets/almond/market_frame.jpg" width="2184" height="1200" loading="lazy" alt="The same timber frame twice, first bending in red and failing at 32.8 mm, then blue and passing at 4.3 mm"><figcaption>The same frame before and after resizing. Indicative check, 16 mm limit</figcaption></figure>
+    <figure><img vite-ignore src="assets/almond/market_sun.jpg" width="1080" height="1205" loading="lazy" alt="Axonometric with roofs and floors coloured from purple to yellow by sunlight"><figcaption>A year of sun on the roofs and floors</figcaption></figure>
+    <figure><img vite-ignore src="assets/almond/market_joints.jpg" width="1308" height="760" loading="lazy" alt="Three close ups of orange steel plates bolted to timber columns, beams and ribs"><figcaption>Column shoe, beam joint and vault rib</figcaption></figure>
   </section>
-  <section class="ch work" id="w-ginkgo" data-station="01" data-name="LATEST — GINKGO" style="--h:120vh">
-    <div class="plac"><p class="pk">W.02 · TOOL / FILM · 2026.11.16</p><h3>Ginkgo</h3>
-      <p>A phone photo of Münsterplatz, Freiburg — the Fischbrunnen before a ribbed 1970s department store — rebuilt as a Blender scene by a team of agents, each measuring from a solved camera instead of guessing.</p>
-      <dl class="meta"><div><dt>Run</dt><dd>fischbrunnen · agents orbit v4</dd></div><div><dt>Medium</dt><dd>Blender 5.1 · Unreal 5.8 · Claude Code</dd></div></dl>
-      <a class="go" href="tools.html#p-ginkgo">Open the documentation →</a></div>
+  <section class="haus plates plates-duet plates-hush" data-tea="ALM ***" data-look="03/03" data-tab="almond" aria-label="Almond, drawings">
+    <div class="crown"><span>Almond</span><span class="crown-mid">The drawings</span><span>Liangjung /2026</span></div>
+    <figure><img vite-ignore src="assets/almond/halle_tapponnier.jpg" width="1080" height="768" loading="lazy" alt="Section perspective through a curved roof hall with two floors of rooms and trees behind"><figcaption>Halle Tapponnier, Annemasse, section perspective</figcaption></figure>
+    <figure><img vite-ignore src="assets/almond/library_elevations.jpg" width="2000" height="1212" loading="lazy" alt="Line elevations of a conifer, a person, a bench, a street lamp, a table, a stool, a chair and a sofa on one ground line"><figcaption>Eight library models in elevation, all at one scale</figcaption></figure>
   </section>
-  <section class="ch work" id="w-kern" data-station="01" data-name="LATEST — KERN" style="--h:120vh">
-    <div class="plac"><p class="pk">W.03 · SOFTWARE · 2026.11.10</p><h3>Kern</h3>
-      <p>A calm 3D modeller: NURBS and solids, a command prompt that asks for one thing at a time, a neo-Swiss look with a little play in it. Play mode grows streets and courtyards; the same model then meets a structural check and an evacuation run.</p>
-      <dl class="meta"><div><dt>Version</dt><dd>0.2.0 beta 2</dd></div><div><dt>Medium</dt><dd>Electron · React · three.js · OpenCASCADE</dd></div></dl>
-      <a class="go" href="tools.html#p-kern">Open the documentation →</a></div>
-  </section>
-  <section class="ch work" id="w-y2k" data-station="01" data-name="LATEST — PROJECT Y2K" style="--h:120vh">
-    <div class="plac"><p class="pk">W.04 · GAME · 2026.11.11</p><h3>Project Y2K</h3>
-      <p>Content v072, “organic”: Rei re-rigged to read as a body, not a puppet — the chest leans into starts and stops, the frozen fidget slide is gone — through the neon night market.</p>
-      <dl class="meta"><div><dt>Build</dt><dd>plugin 0.58.0 · content v072</dd></div><div><dt>Medium</dt><dd>Unreal Engine 5.8</dd></div></dl>
-      <a class="go" href="y2k.html">Enter the game room →</a></div>
-  </section>
+</article>
 
-  <section class="ch" id="s-field" data-station="02" data-name="FIELD" style="--h:320vh">
-    <div class="plac plac-chap"><p class="pk">02 / FIELD</p><h2>Field documentation</h2><p>Seven photographs from crits, workshops and shows, printed large and stood along the walk. Each gate you pass reprints them on another Kodak stock — Portra 400, Gold 200, Ektar 100.</p>
-      <ul class="figs"><li>Campus, SUTD</li><li>Studio · the QR that opens the work</li><li>Museum of Memories · final review</li><li>Pin-up review, EPFL</li><li>Fabrication lab · Zünd cutter</li><li>SUTD showcase · live demo</li><li>Build week · bamboo and sail</li></ul></div>
+<!-- 3 CORE STUDIO 01 -->
+<article id="studio" style="--glow:var(--ruby)" aria-labelledby="h-studio">
+  <section class="haus lead" data-tea="CS1 ***" data-look="01/03" data-tab="studio">
+    <div class="crown"><span>Architecture</span><span class="crown-mid">SUTD 20.101</span><span>Liangjung /2026</span></div>
+    <div class="lead-text">
+      <h2 class="sash" id="h-studio">Core Studio 01</h2>
+      <p class="under">Four exercises, ending at MoMA Singapore, 2025</p>
+      <p>Most museums show work that is already finished. MoMA Singapore, the last project of the studio, is an inverted pyramid that goes twelve metres down under the Padang, and visitors walk down into it to make work alongside machines.</p>
+      <p>I used Claude, Rhino and Midjourney to try versions of it quickly, and the images came almost too easily. So I printed them, laid tracing paper on top and drew the building again in ink, which showed me that proportions I had believed in the renders were wrong. The three exercises before it are a landscape, a reef and a house.</p>
+      <dl class="facts"><div><dt>Status</dt><dd>Complete</dd></div><div><dt>Tools</dt><dd>Rhino, Grasshopper, Wasp, ink on tracing paper</dd></div><div><dt>Site</dt><dd>The Padang, Singapore</dd></div></dl>
+      <a class="go" href="studio1.html">Open the full project →</a>
+    </div>
+    <figure class="lead-pic draw"><img vite-ignore src="assets/cs1/ex4_sectionaxon.jpg" width="2200" height="2200" loading="lazy" alt="Section axonometric of an inverted pyramid cut into terracotta coloured ground"><figcaption>MoMA Singapore, section axonometric</figcaption></figure>
   </section>
+  <section class="haus plates plates-duet" data-tea="CS1 ***" data-look="02/03" data-tab="studio" aria-label="MoMA Singapore, drawings">
+    <div class="crown"><span>Core Studio 01</span><span class="crown-mid">MoMA Singapore</span><span>Liangjung /2026</span></div>
+    <figure><img vite-ignore src="assets/cs1/ex4_perspective_plate.jpg" width="2200" height="1300" loading="lazy" alt="Section perspective of inverted concrete volumes sunk into terracotta ground"><figcaption>Section perspective, 1:100 on the sheet</figcaption></figure>
+    <figure><img vite-ignore src="assets/cs1/ex4_plan.jpg" width="2200" height="2200" loading="lazy" alt="Plan of overlapping rotated rooms among trees"><figcaption>Plan, 1:250 on the sheet</figcaption></figure>
+  </section>
+  <section class="haus plates plates-cs1" data-tea="CS1 ***" data-look="03/03" data-tab="studio" aria-label="Core Studio 01, images">
+    <div class="crown"><span>Core Studio 01</span><span class="crown-mid">First three exercises</span><span>Liangjung /2026</span></div>
+    <figure><img vite-ignore src="assets/cs1/ex1_axon_plate.jpg" width="1780" height="1780" loading="lazy" alt="Axonometric drawing of concrete ribbons looping out of a landscape"><figcaption>Loopscape, field axonometric</figcaption></figure>
+    <figure><img vite-ignore src="assets/cs1/ex2_plate.jpg" width="1780" height="1780" loading="lazy" alt="Underwater section through carved limestone chambers"><figcaption>Yara Minga, section through the reef</figcaption></figure>
+    <figure><img vite-ignore src="assets/cs1/ex3_plan_plate.jpg" width="1630" height="1630" loading="lazy" alt="Plan of a house made from a circle, a square and a triangle around a green core"><figcaption>Scarlet Cloister, plan</figcaption></figure>
+  </section>
+</article>
 
-  <section class="ch" id="s-arcade" data-station="03" data-name="ARCADE" style="--h:210vh">
-    <div class="plac plac-chap"><p class="pk">03 / ARCADE</p><h2>Pick a machine, win a room</h2>
-      <p>Click a machine in the pavilion — or choose here. Each one pays out a project on a prize ticket.</p>
-      <div class="pick" id="pick">
-        <button type="button" data-bay="0"><span>M.01</span>Capsule</button>
-        <button type="button" data-bay="1"><span>M.02</span>Claw</button>
-        <button type="button" data-bay="2"><span>M.03</span>Bricks</button>
-        <button type="button" data-bay="3"><span>M.04</span>Air hockey</button>
-      </div></div>
+<!-- 4 GINKGO -->
+<article id="ginkgo" style="--glow:var(--marigold)" aria-labelledby="h-ginkgo">
+  <section class="haus lead flip" data-tea="GNK *" data-look="01/02" data-tab="ginkgo">
+    <div class="crown"><span>Software</span><span class="crown-mid">World building</span><span>Liangjung /2026</span></div>
+    <div class="lead-text">
+      <h2 class="sash" id="h-ginkgo">Ginkgo</h2>
+      <p class="under">Builds places in Unreal Engine from a description, 2025 to 2026</p>
+      <p>Ginkgo takes a written description of a place and builds it in Unreal Engine. It works out the layout first, then places the geometry, and at the end it walks the route to check that someone could get through. The same seed gives the same building back, so I can change one thing and see what it did.</p>
+      <p>For the film here, a group of AI agents rebuilt Münsterplatz in Freiburg from one phone photo. The room on the next page is my first studio in Lausanne, a small one with a big loft bed, which I rebuilt from my own photos to get that week back.</p>
+      <dl class="facts"><div><dt>Status</dt><dd>In progress</dd></div><div><dt>Tools</dt><dd>Unreal Engine 5.8, Blender 5.1, Claude Code</dd></div><div><dt>Tests</dt><dd>563 passing</dd></div></dl>
+      <a class="go" href="tools.html#p-ginkgo">Open the full project →</a>
+    </div>
+    <figure class="lead-pic tall"><video data-reel data-src="assets/latest/ginkgo_freiburg_orbit.mp4" poster="assets/latest/ginkgo_freiburg_orbit.jpg" width="720" height="900" muted loop playsinline preload="none" aria-label="Film of the Freiburg square rebuilt by agents"></video><button type="button" class="hush" hidden>Pause</button><figcaption>Münsterplatz and the timeline of each agent</figcaption></figure>
   </section>
+  <section class="haus plates plates-gnk" data-tea="GNK *" data-look="02/02" data-tab="ginkgo" aria-label="Ginkgo, images">
+    <div class="crown"><span>Ginkgo</span><span class="crown-mid">World library</span><span>Liangjung /2026</span></div>
+    <figure><img vite-ignore src="assets/ginkgo/station_aerial.jpg" width="1280" height="960" loading="lazy" alt="White pump station with two spillways on a dark basalt cliff above the sea"><figcaption>Pump station on a cliff, written entirely in code</figcaption></figure>
+    <figure><img vite-ignore src="assets/ginkgo/junction_aerial.jpg" width="1280" height="960" loading="lazy" alt="Model of a city crossing with a red taxi loop, trees and four buildings"><figcaption>City junction around a taxi loop</figcaption></figure>
+    <figure><img vite-ignore src="assets/ginkgo/lausanne_room.jpg" width="720" height="405" loading="lazy" alt="Sunlit studio with a plant shelf beside an open balcony door"><figcaption>The studio in Lausanne, rebuilt from my photos</figcaption></figure>
+  </section>
+</article>
 
-  <section class="ch" id="s-index" data-station="04" data-name="INDEX" style="--h:170vh">
-    <div class="plac plac-chap"><p class="pk">04 / INDEX</p><h2>Everything, in drawers</h2>
-      <ol class="idx" id="idx"></ol></div>
+<!-- 5 PROJECT Y2K -->
+<article id="y2k" class="lip" style="--glow:var(--leather)" aria-labelledby="h-y2k">
+  <section class="haus lead" data-tea="Y2K *" data-look="01/03" data-tab="y2k">
+    <div class="crown"><span>Game</span><span class="crown-mid">World building</span><span>Liangjung /2026</span></div>
+    <div class="lead-text">
+      <h2 class="sash" id="h-y2k">Project Y2K</h2>
+      <p class="under">Action RPG in Unreal Engine 5.8, 2026</p>
+      <p>Project Y2K is an action RPG I’m making in Unreal Engine, set in a dense Y2K city. The streets are generated by script in Rhino through Almond, the same tool I use for buildings, so the game also tests the software. A drawing can hide a bad corner, but a player will walk straight into it.</p>
+      <p>There are ten characters, and each one starts as a drawn sheet before it is modelled and rigged. I’m still working on how they move, and on how the player and the people in the street react to each other.</p>
+      <dl class="facts"><div><dt>Status</dt><dd>Playable build, with this street still to be added</dd></div><div><dt>Tools</dt><dd>Unreal Engine 5.8, Blender, Meshy</dd></div><div><dt>City</dt><dd>Mirai Ward and six districts</dd></div></dl>
+      <a class="go" href="y2k.html">Open the full project →</a>
+    </div>
+    <figure class="lead-pic"><video data-reel data-src="assets/y2k/dec_reel.mp4" poster="assets/y2k/dec_reel.jpg" width="1280" height="720" muted loop playsinline preload="none" aria-label="Film of a giant armoured machine rolling down a neon street towards a small figure on a zebra crossing"></video><button type="button" class="hush" hidden>Pause</button><figcaption>Okaiko comes down the street towards Rei</figcaption></figure>
   </section>
+  <section class="haus plates plates-y2k" data-tea="Y2K *" data-look="02/03" data-tab="y2k" aria-label="Project Y2K, characters and street">
+    <div class="crown"><span>Project Y2K</span><span class="crown-mid">The street</span><span>Liangjung /2026</span></div>
+    <figure><img vite-ignore src="assets/y2k/dec_rei_facing_okaiko.jpg" width="1600" height="900" loading="lazy" alt="A figure with long white hair and a red coat stands in front of the glowing turbine face of a giant machine, between leaning street fronts"><figcaption>Rei in front of Okaiko</figcaption></figure>
+    <figure><img vite-ignore src="assets/y2k/dec_tower_skyline_look_up.jpg" width="1600" height="900" loading="lazy" alt="Looking up between yellow arcades and stacked capsule flats at a building sized robot"><figcaption>Kuroko, seen from the pavement</figcaption></figure>
+    <figure><img vite-ignore src="assets/y2k/dec_rei_ground_strike.jpg" width="1600" height="900" loading="lazy" alt="Rock and glowing cracks burst out of the road around a figure in a red coat"><figcaption>Rei breaks the road open</figcaption></figure>
+  </section>
+  <section class="haus plates plates-y2k plates-gnk" data-tea="Y2K *" data-look="03/03" data-tab="y2k" aria-label="Project Y2K, the city">
+    <div class="crown"><span>Project Y2K</span><span class="crown-mid">The city</span><span>Liangjung /2026</span></div>
+    <figure><img vite-ignore src="assets/y2k/dec_okaiko_axonometric.jpg" width="1600" height="900" loading="lazy" alt="Axonometric view of a long armoured machine walking down a street lined with narrow shop buildings"><figcaption>Okaiko in the street, axonometric</figcaption></figure>
+    <figure><img vite-ignore src="assets/y2k/dec_folded_facade.jpg" width="1280" height="720" loading="lazy" alt="Tower with a folded triangular facade at the end of a violet street"><figcaption>Neon Gateway, the folded facade</figcaption></figure>
+    <figure><img vite-ignore src="assets/y2k/dec_lowlight_bar.jpg" width="1390" height="784" loading="lazy" alt="Dim bar with a leather bench, round tables and a lit wall of bottles"><figcaption>Inside Lowlight, a basement bar</figcaption></figure>
+  </section>
+</article>
 
-  <section class="ch" id="s-contact" data-station="05" data-name="CONTACT" style="--h:190vh">
-    <div class="plac plac-contact"><p class="pk">05 / CONTACT</p><h2>Let’s build<br>something <i>odd</i>.</h2>
-      <button type="button" class="xp-go" id="xp-go"><span>06 / FREE EXPLORE</span>Walk the model yourself →</button>
-      <dl class="meta">
-        <div><dt>Email</dt><dd><a href="mailto:liangjung.lj@gmail.com">liangjung.lj@gmail.com</a></dd></div>
-        <div><dt>Instagram</dt><dd><a href="https://www.instagram.com/ljungart/" target="_blank" rel="noopener">@ljungart</a></dd></div>
-        <div><dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/liangjung-218074295" target="_blank" rel="noopener">liangjung</a></dd></div>
-        <div><dt>Rooms</dt><dd><a href="tools.html">Tools</a> · <a href="studio1.html">Studio</a> · <a href="museum.html">Museum</a> · <a href="y2k.html">Y2K</a> · <a href="art.html">Art</a> · <a href="archive.html">Plain archive</a></dd></div>
-      </dl>
-      <p class="colo">© 2026 Chen Liang Jung · a three.js world · set in Space Grotesk + IBM Plex Mono · built with Claude</p></div>
+<article id="hortus" style="--glow:var(--wilde)" aria-labelledby="h-hortus">
+  <section class="haus lead flip" data-tea="HRT ***" data-look="01/03" data-tab="hortus">
+    <div class="crown"><span>Research</span><span class="crown-mid">EPFL, RIOT</span><span>Liangjung, Bottari /2026</span></div>
+    <div class="lead-text">
+      <h2 class="sash" id="h-hortus">HORTUS</h2>
+      <p class="under">Innovation as a commodity, with Ella Bottari, 2026</p>
+      <p>HORTUS is an office building by Herzog &amp; de Meuron on the edge of Basel, known for its floors of timber and rammed earth. Ella and I spent a semester finding out who had to pay before those floors could exist. No fire norm covered them, so in 2020 the developer, Senn, paid to put one in a furnace in Linz. It passed in the sixty first minute, and two months later the engineers filed a patent on it.</p>
+      <p>A robot arm at ETH could ram one element in eighteen minutes, and in the end about ten people made some eight hundred of them by hand beside the site. Switzerland has around 13,000 architecture offices, and very few have a client who will pay for a test like that, so this kind of innovation stays with the offices that were already large.</p>
+      <dl class="facts"><div><dt>Status</dt><dd>Complete, autumn 2026</dd></div><div><dt>Authors</dt><dd>Chen Liang Jung and Ella Bottari</dd></div><div><dt>Model</dt><dd>Twelve layers of the facade, 6 metres wide and 9 high</dd></div></dl>
+      <a class="go" href="hortus.html">Open the full project →</a>
+    </div>
+    <figure class="lead-pic"><model-viewer class="compact" src="assets/riot/riot_ar.glb" ios-src="assets/riot/riot_ar.usdz" animation-name="Explode" ar ar-modes="webxr scene-viewer quick-look" camera-controls touch-action="pan-y" camera-orbit="-50deg 78deg 97%" interaction-prompt="none" shadow-intensity="1" alt="3D model of two bays of the HORTUS facade with its layers pulled apart: timber posts, slab edge, insulation, windows, blinds and tilted solar panels"><span slot="poster" class="tulle"><img vite-ignore src="assets/riot/riot_ar.jpg" width="2000" height="2400" loading="lazy" alt="The HORTUS facade pulled apart into its layers"></span><button slot="ar-button" class="cruise">Place it in your room</button></model-viewer><label class="corset" hidden><span>Together</span><input type="range" min="1" max="4" step=".01" value="4" aria-label="Pull the facade apart"><span>Apart</span></label><figcaption>The facade in twelve layers. Drag to turn it, or open it on a phone to see it in AR</figcaption></figure>
   </section>
+  <section class="haus plates plates-duet plates-ella" data-tea="HRT ***" data-look="02/03" data-tab="hortus" aria-label="HORTUS, the building and the tests">
+    <div class="crown"><span>HORTUS</span><span class="crown-mid">The floor and how it was proved</span><span>Liangjung, Bottari /2026</span></div>
+    <figure><img vite-ignore src="assets/riot/riot_hortus_storeys.jpg" width="2400" height="1821" loading="lazy" alt="Axonometric line drawing of HORTUS with its five storeys lifted apart around a courtyard, labelled from the solar roof down to 232 concrete piers"><figcaption>The building opened storey by storey, 1:500</figcaption></figure>
+    <figure><img vite-ignore src="assets/riot/riot_strata_tests.jpg" width="2400" height="2216" loading="lazy" alt="Line drawings of the field factory where people ram earth by hand, the robot arm at ETH and the fire test in Linz"><figcaption>The field factory, the robot at ETH and the fire test in Linz</figcaption></figure>
+  </section>
+  <section class="haus plates plates-duet plates-ella" data-tea="HRT ***" data-look="03/03" data-tab="hortus" aria-label="HORTUS, the country and the site">
+    <div class="crown"><span>HORTUS</span><span class="crown-mid">Who holds what</span><span>Liangjung, Bottari /2026</span></div>
+    <figure><img vite-ignore src="assets/riot/riot_map_offices.jpg" width="2400" height="1697" loading="lazy" alt="Map of Switzerland with one mark for each of its 13,057 architecture offices, the large offices as triangles and the schools as rings"><figcaption>Every architecture office in Switzerland, with the schools. Data: BFS and swisstopo</figcaption></figure>
+    <figure><img vite-ignore src="assets/riot/riot_construction_site.jpg" width="2400" height="2004" loading="lazy" alt="Exploded line drawing of the HORTUS site linking the client, planners, software, timber mill, field factory and crane work"><figcaption>The construction site, from the client to the crane</figcaption></figure>
+  </section>
+</article>
+
+<!-- CONTACT -->
+<section class="haus finale" id="contact" data-tea="JUNG" data-look="/2026" aria-labelledby="h-contact">
+  <div class="crown"><span>Portfolio</span><span class="crown-mid">Contact</span><span>Liangjung /2026</span></div>
+  <figure class="finale-pic"><img vite-ignore src="assets/photo/campus.jpg" width="960" height="1280" loading="lazy" alt="Liang Jung standing between the terraces of the SUTD campus"></figure>
+  <div class="finale-text">
+    <h2 class="call" id="h-contact">Thanks for reading this far. You can write to me at</h2>
+    <a class="finale-mail" href="mailto:liangjung.lj@gmail.com">liangjung.lj@gmail.com</a>
+    <ul class="finale-links">
+      <li><a href="https://www.linkedin.com/in/liangjung-218074295" target="_blank" rel="noopener">LinkedIn ↗</a></li>
+      <li><a href="https://www.instagram.com/ljungart/" target="_blank" rel="noopener">Instagram ↗</a></li>
+      <li><a href="https://github.com/liangjunglj-cpu" target="_blank" rel="noopener">GitHub ↗</a></li>
+      <li><a href="archive.html">Full archive →</a></li>
+    </ul>
+  </div>
+  <a class="portal" href="world.html"><span class="call">There is also a 3D version you can walk around in</span><img vite-ignore src="assets/og/world.jpg" width="1600" height="900" loading="lazy" alt="The 3D world: a white model city with orange trees and framed work"><span class="go">Enter the 3D world →</span></a>
+</section>
 </main>
 
-<script type="module" src="/world/main.js"></script>
-<script defer src="passport.js?v=3"></script>
+<!-- page number + colour tabs, fixed to the page edge -->
+<nav class="hanky" aria-label="Selected projects">
+  <p class="hanky-tea" aria-hidden="true"><b id="tea">JUNG</b> <span id="look">/2026</span></p>
+  <div class="hanky-row">
+    <a href="#museum" data-for="museum" style="--glow:var(--castro)" aria-label="Museum of Memories" title="Museum of Memories"></a>
+    <a href="#almond" data-for="almond" style="--glow:var(--carnation)" aria-label="Almond" title="Almond"></a>
+    <a href="#studio" data-for="studio" style="--glow:var(--ruby)" aria-label="Core Studio 01" title="Core Studio 01"></a>
+    <a href="#ginkgo" data-for="ginkgo" style="--glow:var(--marigold)" aria-label="Ginkgo" title="Ginkgo"></a>
+    <a href="#y2k" data-for="y2k" style="--glow:var(--leather)" aria-label="Project Y2K" title="Project Y2K"></a>
+    <a href="#hortus" data-for="hortus" style="--glow:var(--wilde)" aria-label="HORTUS" title="HORTUS"></a>
+  </div>
+</nav>
+
+<script type="module" src="/folio/folio.js"></script>
 </body>
 </html>

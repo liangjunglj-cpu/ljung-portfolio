@@ -2,10 +2,10 @@ import { defineConfig } from 'vite';
 import { cpSync, readdirSync, statSync } from 'node:fs';
 import { resolve, join } from 'node:path';
 
-// The home page (index.html → world/main.js) is bundled by Vite.
+// The formal front page (index.html → folio/) and the 3D world (world.html → world/main.js) are bundled by Vite.
 // Every other room (tools.html, y2k.html …) is still plain static HTML/CSS/JS:
 // copy those files into dist untouched so the deployed site is complete.
-const KEEP_OUT = new Set(['node_modules', 'dist', 'world', '.git', '.github', '.claude', 'index.html', 'lab.html',
+const KEEP_OUT = new Set(['node_modules', 'dist', 'world', 'folio', '.git', '.github', '.claude', 'index.html', 'world.html', 'lab.html',
   'package.json', 'package-lock.json', 'vite.config.js', 'LiangJung-Portfolio.html', 'README.md', '.gitignore']);
 
 function copyStaticRooms() {
@@ -32,7 +32,7 @@ export default defineConfig({
     assetsDir: 'w',
     emptyOutDir: true,
     chunkSizeWarningLimit: 1200,
-    rollupOptions: { input: { index: resolve('index.html') } }
+    rollupOptions: { input: { index: resolve('index.html'), world: resolve('world.html') } }
   },
   plugins: [copyStaticRooms()]
 });
